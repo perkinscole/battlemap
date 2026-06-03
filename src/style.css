@@ -90,6 +90,35 @@ body::after {
   color: var(--ink-dim);
   margin-bottom: 10px;
 }
+/* collapsible panel header */
+.panel-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 10px;
+  background: transparent;
+  border: none;
+  color: var(--ink-dim);
+  font-family: inherit;
+  cursor: pointer;
+}
+.panel-toggle:hover { color: var(--ink); }
+.panel-chevron { font-size: 11px; transition: transform 0.22s ease; }
+.panel-body {
+  overflow: hidden;
+  max-height: 80vh;
+  transition: max-height 0.26s ease, opacity 0.2s ease;
+}
+#layers.collapsed { min-width: 0; width: 150px; }
+#layers.collapsed .panel-toggle { margin-bottom: 0; }
+#layers.collapsed .panel-body {
+  max-height: 0 !important;
+  opacity: 0;
+  pointer-events: none;
+}
+#layers.collapsed .panel-chevron { transform: rotate(-90deg); }
 .layer-toggle {
   display: flex;
   align-items: center;
@@ -245,6 +274,9 @@ body::after {
 .swatch-base  { background: #4fd08a; box-shadow: 0 0 8px #4fd08a; }
 .swatch-space { background: #b388ff; box-shadow: 0 0 8px #b388ff; }
 .swatch-front { background: #ff3b3b; box-shadow: 0 0 8px #ff3b3b; }
+.swatch-syria { background: #f5c518; box-shadow: 0 0 8px #f5c518; }
+.swatch-gaza  { background: #ff6b35; box-shadow: 0 0 8px #ff6b35; }
+.swatch-isw   { background: #ff5db1; box-shadow: 0 0 8px #ff5db1; }
 .panel-hint {
   margin: 8px 4px 0;
   font-size: 10px;

@@ -111,16 +111,20 @@ function battleColor(w) {
 // ======================================================
 //  LOAD DATA + WIRE LAYERS
 // ======================================================
-const layerState = { battles: true, groups: true, spheres: true, manufacturers: true, bases: true, space: true, frontline: true };
+const layerState = {
+  battles: true, groups: true, spheres: true, manufacturers: true, bases: true, space: true,
+  th_ukraine: true, th_syria: true, th_gaza: true, 'th_ukraine-isw': false,
+};
 let battles = [], groups = [], blocs = { blocs: {}, countries: {} };
 let militaries = {}, manufacturers = [], bases = [], launchSites = [], spacePowers = {}, arsenal = [];
-let frontline = { areas: [], asOf: null }, frontPaths = [];
+let frontline = { areas: [], asOf: null }, fronts = { theaters: [] };
+let theaters = [], frontPaths = [];
 let polyFeaturesAll = [];
 
 (async function init() {
   try {
     setStatus('LOADING FEEDS…');
-    const [b, g, bl, countries, mil, mfr, bs, sp, ars, fl] = await Promise.all([
+    const [b, g, bl, countries, mil, mfr, bs, sp, ars, fl, fr] = await Promise.all([
       loadJSON('/data/battles.json').catch(() => ({ events: [], generated: null })),
       loadJSON('/data/groups.json'),
       loadJSON('/data/blocs.json'),
@@ -131,6 +135,7 @@ let polyFeaturesAll = [];
       loadJSON('/data/space.json').catch(() => ({ powers: {}, launch_sites: [] })),
       loadJSON('/data/arsenal.json').catch(() => ({ systems: [] })),
       loadJSON('/data/frontline.json').catch(() => ({ areas: [], asOf: null })),
+      loadJSON('/data/fronts.json').catch(() => ({ theaters: [] })),
     ]);
 
     battles = b.events || [];
@@ -143,6 +148,8 @@ let polyFeaturesAll = [];
     launchSites = sp.launch_sites || [];
     arsenal = ars.systems || [];
     frontline = fl;
+    fronts = fr || { theaters: [] };
+    theaters = buildTheaters();
 
     groups.forEach((d) => { d._kind = 'group'; });
     manufacturers.forEach((d) => { d._kind = 'mfr'; });
@@ -182,9 +189,10 @@ let polyFeaturesAll = [];
       })
       .onPolygonClick((f) => {
         const name = f.properties.ADMIN;
-        if ((name === 'Ukraine' || name === 'Russia') && frontPaths.length) {
-          focusFront();
-          openDetail(buildFrontDossier());
+        const th = theaters.find((t) => (t.countries || []).includes(name) && t.areas.length);
+        if (th) {
+          focusTheater(th);
+          openDetail(buildTheaterDossier(th));
         } else {
           openDetail(buildCountryDossier(f));
         }
@@ -228,7 +236,7 @@ let polyFeaturesAll = [];
       .ringPropagationSpeed(1.4)
       .ringRepeatPeriod((d) => 900 - d.weight * 400);
 
-    // ---- FRONT LINE (control-area outlines via paths) ----
+    // ---- FRONT LINES (multi-theater control-area outlines via paths) ----
     buildFrontPaths();
     globe
       .pathPoints('pts')
@@ -237,17 +245,17 @@ let polyFeaturesAll = [];
       .pathPointAlt(0.012)
       .pathColor((d) => d.color)
       .pathStroke((d) => d.stroke)
-      .pathDashLength((d) => (d.status === 'contested' ? 0.4 : 1))
-      .pathDashGap((d) => (d.status === 'contested' ? 0.2 : 0))
+      .pathDashLength((d) => (d.dashed ? 0.4 : 1))
+      .pathDashGap((d) => (d.dashed ? 0.2 : 0))
       .pathTransitionDuration(0)
       .onPathHover((d) => {
         if (!d) { if (hoverKind === 'front') { hideTooltip(); hoverKind = null; } return; }
         hoverKind = 'front';
         showTooltip(`
-          <div class="tt-kicker" style="color:${d.color}">${esc(FRONT_LABEL[d.status])}</div>
-          <div class="tt-title">${esc(d.name || 'Control area')}</div>
-          <div class="tt-meta">Ukraine theater · as of ${esc(frontline.asOf || '—')}</div>
-          <div class="tt-cta">CLICK UKRAINE FOR THE FULL PICTURE</div>`, lastEvt);
+          <div class="tt-kicker" style="color:${d.color}">${esc(d.label)}</div>
+          <div class="tt-title">${esc(d.theaterName)}</div>
+          <div class="tt-meta">${esc(d.name && d.name !== d.label ? d.name + ' · ' : '')}as of ${esc(fmtAsOf(d.asOf))}</div>
+          <div class="tt-cta">CLICK THE COUNTRY FOR THE FULL PICTURE</div>`, lastEvt);
       });
     updateFrontline();
 
@@ -269,7 +277,11 @@ let polyFeaturesAll = [];
     $('#count-manufacturers').textContent = manufacturers.length;
     $('#count-bases').textContent = bases.length;
     $('#count-space').textContent = launchSites.length;
-    $('#count-frontline').textContent = (frontline.counts && frontline.counts.occupied) || frontline.areas.length || '—';
+    const thById = (id) => theaters.find((t) => t.id === id);
+    $('#count-ukraine').textContent = thById('ukraine')?.areas.length || '—';
+    if ($('#count-syria')) $('#count-syria').textContent = thById('syria')?.areas.length || '—';
+    if ($('#count-gaza')) $('#count-gaza').textContent = thById('gaza')?.areas.length || '—';
+    if ($('#count-ukraine-isw')) $('#count-ukraine-isw').textContent = thById('ukraine-isw')?.areas.length || '—';
     const when = b.generated ? new Date(b.generated) : null;
     $('#data-age').textContent = when
       ? `BATTLE FEED: ${when.toUTCString().replace('GMT', 'UTC')}`
@@ -295,49 +307,124 @@ function refreshBattles() {
   globe.ringsData(hot).ringLat('lat').ringLng('lng');
 }
 
-// ---------- Ukraine front line (control-area outlines) ----------
-const FRONT_COLOR = { occupied: '#ff3b3b', contested: '#c9b8a8', liberated: '#3ddc84' };
-const FRONT_LABEL = { occupied: 'RUSSIAN-OCCUPIED', contested: 'CONTESTED / UNKNOWN', liberated: 'LIBERATED BY UKRAINE' };
+// ---------- active fronts (multi-theater control-area outlines) ----------
+// DeepStateMap's Ukraine feed (frontline.json) classifies by control STATUS;
+// the ArcGIS theaters (fronts.json) classify by FACTION. We normalise both into
+// one theater model: { id, name, label, source, attribution, focus, countries,
+// asOf, legend:[{faction,label,color,status,count}], areas:[{faction,label,color,status,name,ring}] }.
 
+const DEEPSTATE_FACTIONS = {
+  occupied: { label: 'Russian-occupied', color: '#ff3b3b' },
+  contested: { label: 'Contested / unknown', color: '#c9b8a8' },
+  liberated: { label: 'Liberated by Ukraine', color: '#3ddc84' },
+};
+const THEATER_SUMMARY = {
+  ukraine: 'Red outlines trace the boundary of Russian-occupied territory — its western edge is the active front. Contested sectors are dashed. Source: DeepStateMap (community OSINT).',
+  syria: 'Post-Assad Syria is partitioned between the HTS-led interim government (teal), the Kurdish-led SDF in the northeast (gold), Turkish-backed factions (orange) and an Israeli buffer in the south (blue). Govt–SDF contested zones are dashed.',
+  gaza: 'Red dashed areas are cumulative IDF evacuation orders; blue is the Al-Mawasi designated humanitarian zone. Zones overlap and shift frequently — this is displacement geography, not a front line.',
+  'ukraine-isw': 'A second-opinion overlay: ISW’s independently assessed Russian control (pink, dashed) and recently assessed gains (amber), for cross-checking the DeepStateMap front. Off by default.',
+};
+
+function deepStateTheater(fl) {
+  const counts = fl.counts || {};
+  const order = ['occupied', 'contested', 'liberated'];
+  return {
+    id: 'ukraine',
+    name: 'Ukraine — Russian Invasion',
+    label: 'Front line / control of terrain',
+    source: fl.source || 'DeepStateMap (deepstatemap.live) — OSINT, community-sourced',
+    attribution: fl.attribution || 'Control data © DeepStateMap contributors',
+    focus: { lat: 48.3, lng: 36.5, altitude: 0.62 },
+    countries: ['Ukraine', 'Russia'],
+    asOf: fl.asOf || null,
+    primary: true,
+    legend: order.filter((s) => counts[s]).map((s) => ({
+      faction: s, label: DEEPSTATE_FACTIONS[s].label, color: DEEPSTATE_FACTIONS[s].color, status: s, count: counts[s],
+    })),
+    areas: (fl.areas || []).map((a) => ({
+      faction: a.status,
+      label: DEEPSTATE_FACTIONS[a.status]?.label || a.status,
+      color: DEEPSTATE_FACTIONS[a.status]?.color || '#ffffff',
+      status: a.status,
+      name: a.name,
+      ring: a.ring,
+    })),
+  };
+}
+
+function buildTheaters() {
+  const list = [];
+  if ((frontline.areas || []).length) list.push(deepStateTheater(frontline));
+  for (const t of fronts.theaters || []) list.push(t);
+  return list;
+}
+
+// flatten every theater's areas into globe paths (built once; visibility filtered on toggle)
 function buildFrontPaths() {
-  // each control-area ring becomes one path, colored by control status
-  frontPaths = (frontline.areas || []).map((a) => ({
-    status: a.status,
-    name: a.name,
-    color: FRONT_COLOR[a.status] || '#ffffff',
-    stroke: a.status === 'occupied' ? 2.2 : 1.4,
-    // path points want [lat, lng]; the feed stores rings as [lng, lat]
-    pts: a.ring.map(([lng, lat]) => [lat, lng]),
-  }));
+  frontPaths = [];
+  for (const th of theaters) {
+    for (const a of th.areas) {
+      if (!a.ring || a.ring.length < 2) continue;
+      const dashed = a.status === 'contested' || th.id === 'ukraine-isw';
+      const stroke = a.status === 'occupied' ? 2.2 : a.status === 'control' ? 1.6 : 1.3;
+      frontPaths.push({
+        theaterId: th.id,
+        theaterName: th.name,
+        asOf: th.asOf,
+        faction: a.faction,
+        label: a.label,
+        color: a.color,
+        status: a.status,
+        name: a.name,
+        dashed,
+        stroke,
+        // path points want [lat, lng]; feeds store rings as [lng, lat]
+        pts: a.ring.map(([lng, lat]) => [lat, lng]),
+      });
+    }
+  }
 }
 
 function updateFrontline() {
-  globe.pathsData(layerState.frontline ? frontPaths : []);
+  globe.pathsData(frontPaths.filter((p) => layerState['th_' + p.theaterId]));
 }
 
-function focusFront() {
+function focusTheater(th) {
   controls.autoRotate = false;
-  globe.pointOfView({ lat: 48.3, lng: 36.5, altitude: 0.62 }, 1100);
+  globe.pointOfView(th.focus || { lat: 30, lng: 35, altitude: 0.6 }, 1100);
 }
 
-function buildFrontDossier() {
-  const c = frontline.counts || {};
+// DeepStateMap stamps a localized "01.06 o 21:55" string; ArcGIS gives ISO.
+function fmtAsOf(s) {
+  if (!s) return '—';
+  const d = new Date(s);
+  if (!Number.isNaN(d.getTime()) && /^\d{4}-\d{2}-\d{2}/.test(String(s))) {
+    return d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+  }
+  return String(s);
+}
+
+function shortLabel(l) {
+  const m = String(l).match(/\(([^)]+)\)/);
+  if (m) return m[1];
+  return String(l).split(/[/—–]/)[0].trim().split(/\s+/).slice(0, 2).join(' ');
+}
+
+function buildTheaterDossier(th) {
+  const stats = (th.legend || []).map((l) => `
+    <div class="stat"><div class="stat-n" style="color:${l.color}">${esc(l.count ?? '—')}</div><div class="stat-l">${esc(shortLabel(l.label))}</div></div>`).join('');
+  const chips = (th.legend || []).map((l) => `
+    <span class="chip" style="border-color:${hexA(l.color, 0.6)}"><span style="color:${l.color}">●</span> ${esc(l.label)}</span>`).join('');
+  const kColor = th.legend?.[0]?.color || '#ff3b3b';
   return `
-    <div class="d-kicker" style="color:#ff3b3b">ACTIVE FRONT · LIVE</div>
-    <div class="d-title">Ukraine — Russian Invasion</div>
-    <div class="d-row"><span class="k">As of</span><span class="v">${esc(frontline.asOf || '—')} (Kyiv)</span></div>
-    <div class="stat-grid">
-      <div class="stat"><div class="stat-n" style="color:${FRONT_COLOR.occupied}">${esc(c.occupied ?? '—')}</div><div class="stat-l">Occupied zones</div></div>
-      <div class="stat"><div class="stat-n" style="color:${FRONT_COLOR.contested}">${esc(c.contested ?? '—')}</div><div class="stat-l">Contested</div></div>
-      <div class="stat"><div class="stat-n" style="color:${FRONT_COLOR.liberated}">${esc(c.liberated ?? '—')}</div><div class="stat-l">Liberated</div></div>
-    </div>
-    <div class="chips">
-      <span class="chip" style="border-color:${hexA(FRONT_COLOR.occupied, 0.6)}">${FRONT_LABEL.occupied}</span>
-      <span class="chip" style="border-color:${hexA(FRONT_COLOR.contested, 0.6)}">${FRONT_LABEL.contested}</span>
-      <span class="chip" style="border-color:${hexA(FRONT_COLOR.liberated, 0.6)}">${FRONT_LABEL.liberated}</span>
-    </div>
-    <div class="d-summary">The red outlines trace the boundary of Russian-occupied territory — its western edge is the active front line. Contested zones are dashed. Hover any outline for the local sector.</div>
-    <div class="panel-foot" style="margin-top:18px">${esc(frontline.source || 'DeepStateMap')}. OSINT / community-sourced and approximate — not an official order of battle. Updated ~daily via <code>npm run data</code>.</div>`;
+    <div class="d-kicker" style="color:${kColor}">ACTIVE FRONT · ${th.primary ? 'LIVE OSINT' : 'OSINT / ASSESSED'}</div>
+    <div class="d-title">${esc(th.name)}</div>
+    <div class="d-row"><span class="k">Theater</span><span class="v">${esc(th.label)}</span></div>
+    <div class="d-row"><span class="k">As of</span><span class="v">${esc(fmtAsOf(th.asOf))}</span></div>
+    <div class="stat-grid">${stats}</div>
+    <div class="chips">${chips}</div>
+    <div class="d-summary">${esc(THEATER_SUMMARY[th.id] || '')}</div>
+    <div class="panel-foot" style="margin-top:18px">${esc(th.source)}. OSINT / assessed and approximate — not an official order of battle. Updated via <code>npm run data</code>.</div>`;
 }
 
 function makeGroupMarker(d) {
@@ -636,6 +723,17 @@ let hoverKind = null;
 let lastEvt = null;
 window.addEventListener('mousemove', (e) => { lastEvt = e; }, true);
 
+// ---------- collapse / expand the LAYERS panel ----------
+(() => {
+  const panel = document.getElementById('layers');
+  const btn = document.getElementById('layers-toggle');
+  if (!panel || !btn) return;
+  btn.addEventListener('click', () => {
+    const collapsed = panel.classList.toggle('collapsed');
+    btn.setAttribute('aria-expanded', String(!collapsed));
+  });
+})();
+
 // ---------- layer toggles ----------
 document.querySelectorAll('.layer-toggle').forEach((label) => {
   const layer = label.dataset.layer;
@@ -645,6 +743,6 @@ document.querySelectorAll('.layer-toggle').forEach((label) => {
     if (layer === 'battles') refreshBattles();
     if (layer === 'spheres') globe.polygonsData(input.checked ? polyFeaturesAll : []);
     if (layer === 'groups' || layer === 'manufacturers' || layer === 'bases' || layer === 'space') updateHtmlMarkers();
-    if (layer === 'frontline') updateFrontline();
+    if (layer.startsWith('th_')) updateFrontline();
   });
 });

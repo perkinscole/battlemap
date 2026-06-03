@@ -19,7 +19,11 @@
     </header>
 
     <nav id="layers" class="panel">
-      <div class="panel-title">LAYERS</div>
+      <button id="layers-toggle" class="panel-title panel-toggle" aria-expanded="true" aria-controls="layers-body">
+        <span>LAYERS</span>
+        <span class="panel-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div id="layers-body" class="panel-body">
       <label class="layer-toggle" data-layer="battles">
         <input type="checkbox" checked />
         <span class="swatch swatch-battle"></span>
@@ -58,14 +62,33 @@
         <span class="layer-count" id="count-space">—</span>
       </label>
       <div class="layer-divider">ACTIVE FRONTS</div>
-      <label class="layer-toggle" data-layer="frontline">
+      <label class="layer-toggle" data-layer="th_ukraine">
         <input type="checkbox" checked />
         <span class="swatch swatch-front"></span>
         <span class="layer-label">Ukraine Front Line</span>
-        <span class="layer-count" id="count-frontline">—</span>
+        <span class="layer-count" id="count-ukraine">—</span>
       </label>
-      <div class="panel-hint">Click any country for a military dossier · click Ukraine for the live front</div>
+      <label class="layer-toggle" data-layer="th_syria">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-syria"></span>
+        <span class="layer-label">Syria Control</span>
+        <span class="layer-count" id="count-syria">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="th_gaza">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-gaza"></span>
+        <span class="layer-label">Gaza Zones</span>
+        <span class="layer-count" id="count-gaza">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="th_ukraine-isw">
+        <input type="checkbox" />
+        <span class="swatch swatch-isw"></span>
+        <span class="layer-label">Ukraine · ISW overlay</span>
+        <span class="layer-count" id="count-ukraine-isw">—</span>
+      </label>
+      <div class="panel-hint">Click any country for a military dossier · click Ukraine, Syria or Palestine for the live front</div>
       <div class="panel-foot" id="data-age">—</div>
+      </div>
     </nav>
 
     <div id="tooltip" class="tooltip" aria-hidden="true"></div>
