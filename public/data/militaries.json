@@ -612,6 +612,379 @@
       ],
       "arsenal": { "tanks": 200, "combat_aircraft": 60, "naval": 20, "submarines": 0, "carriers": 0 },
       "summary": "Joined NATO in 2023, doubling the alliance's border with Russia. Maintains conscription and one of Europe's largest artillery forces and wartime reserves relative to its population, plus 64 incoming F-35s."
+    },
+    "Philippines": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 145000,
+      "reserve": 130000,
+      "paramilitary": 50000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 100000, "note": "Shifting from counter-insurgency to territorial defense" },
+        { "name": "Navy", "personnel": 25000, "note": "BrahMos coastal missiles; new frigates & corvettes" },
+        { "name": "Air Force", "personnel": 17000, "note": "FA-50 light fighters; multi-role fighter program planned" }
+      ],
+      "arsenal": { "tanks": 0, "combat_aircraft": 30, "naval": 100, "submarines": 0, "carriers": 0 },
+      "summary": "A US treaty ally reorienting from decades of internal conflict toward South China Sea defense under its modernization program, fielding BrahMos anti-ship missiles and expanding its frigate fleet."
+    },
+    "Malaysia": {
+      "tier": 3,
+      "budget_usd_b": 4,
+      "active": 110000,
+      "reserve": 50000,
+      "paramilitary": 25000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 80000, "note": "PT-91M tanks; territorial defense" },
+        { "name": "Navy", "personnel": 18000, "note": "Two Scorpène submarines; LCS frigate program" },
+        { "name": "Air Force", "personnel": 15000, "note": "Su-30MKM; FA-50 light fighters on order" }
+      ],
+      "arsenal": { "tanks": 50, "combat_aircraft": 60, "naval": 60, "submarines": 2, "carriers": 0 },
+      "summary": "A modest force balancing competing claims in the South China Sea, operating two Scorpène submarines and modernizing its air arm with South Korean FA-50 light fighters."
+    },
+    "Myanmar": {
+      "tier": 3,
+      "budget_usd_b": 2,
+      "active": 350000,
+      "reserve": 0,
+      "paramilitary": 100000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 300000, "note": "Tatmadaw; fighting nationwide civil war since 2021 coup" },
+        { "name": "Navy", "personnel": 19000, "note": "Coastal; one Kilo-class submarine" },
+        { "name": "Air Force", "personnel": 23000, "note": "JF-17, Su-30, Yak-130; airstrikes on resistance" }
+      ],
+      "arsenal": { "tanks": 430, "combat_aircraft": 80, "naval": 130, "submarines": 1, "carriers": 0 },
+      "summary": "A junta military (the Tatmadaw) embroiled in a multi-front civil war since its 2021 coup, increasingly reliant on Russian and Chinese arms and on airpower against resistance forces."
+    },
+    "Bangladesh": {
+      "tier": 3,
+      "budget_usd_b": 4,
+      "active": 165000,
+      "reserve": 0,
+      "paramilitary": 65000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 135000, "note": "Infantry-heavy; major UN peacekeeping contributor" },
+        { "name": "Navy", "personnel": 25000, "note": "Two Chinese Ming-class submarines" },
+        { "name": "Air Force", "personnel": 14000, "note": "F-7, MiG-29; seeking modern multirole jets" }
+      ],
+      "arsenal": { "tanks": 540, "combat_aircraft": 45, "naval": 110, "submarines": 2, "carriers": 0 },
+      "summary": "A large infantry force and one of the world's top UN peacekeeping contributors, modernizing under its 'Forces Goal 2030' plan with Chinese-supplied submarines and frigates."
+    },
+    "Iraq": {
+      "tier": 3,
+      "budget_usd_b": 9,
+      "active": 200000,
+      "reserve": 0,
+      "paramilitary": 130000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 180000, "note": "Rebuilt after the ISIS war; M1 Abrams, T-90" },
+        { "name": "Air Force", "personnel": 5000, "note": "F-16IQ; KAI T-50 trainers" },
+        { "name": "Navy", "personnel": 5000, "note": "Coastal; protects Gulf oil terminals" }
+      ],
+      "arsenal": { "tanks": 350, "combat_aircraft": 30, "naval": 60, "submarines": 0, "carriers": 0 },
+      "summary": "Rebuilt with US support after the war against ISIS, balancing American equipment against Iranian-aligned Popular Mobilization Forces that operate in parallel to the formal state."
+    },
+    "Qatar": {
+      "tier": 3,
+      "budget_usd_b": 16,
+      "active": 28000,
+      "reserve": 0,
+      "paramilitary": 5000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 12000, "note": "Leopard 2, VBCI" },
+        { "name": "Air Force", "personnel": 3000, "note": "Rafale, Typhoon and F-15QA — three top-tier fleets" },
+        { "name": "Navy", "personnel": 3000, "note": "Italian-built corvettes" }
+      ],
+      "arsenal": { "tanks": 60, "combat_aircraft": 90, "naval": 20, "submarines": 0, "carriers": 0 },
+      "summary": "A tiny but extraordinarily wealthy Gulf state that has bought three separate top-tier fighter fleets and hosts Al Udeid, the largest US air base in the Middle East."
+    },
+    "Oman": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 43000,
+      "reserve": 0,
+      "paramilitary": 4000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 32000, "note": "British- and US-equipped land force" },
+        { "name": "Navy", "personnel": 5000, "note": "Guards the Strait of Hormuz approaches" },
+        { "name": "Air Force", "personnel": 5000, "note": "F-16, Eurofighter Typhoon" }
+      ],
+      "arsenal": { "tanks": 120, "combat_aircraft": 60, "naval": 30, "submarines": 0, "carriers": 0 },
+      "summary": "A strategically placed Gulf state and traditional neutral mediator guarding the southern approaches to the Strait of Hormuz, fielding a balanced British- and US-equipped force."
+    },
+    "Jordan": {
+      "tier": 3,
+      "budget_usd_b": 2,
+      "active": 100000,
+      "reserve": 65000,
+      "paramilitary": 15000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 74000, "note": "Elite special operations; counter-terrorism focus" },
+        { "name": "Air Force", "personnel": 14000, "note": "F-16; F-16V upgrades" },
+        { "name": "Navy", "personnel": 500, "note": "Small Red Sea / Aqaba coast guard" }
+      ],
+      "arsenal": { "tanks": 390, "combat_aircraft": 70, "naval": 30, "submarines": 0, "carriers": 0 },
+      "summary": "A small but professional, pro-Western force and key counter-terrorism partner with renowned special operations, bordering Israel, Syria, Iraq and Saudi Arabia in a volatile neighborhood."
+    },
+    "Kuwait": {
+      "tier": 3,
+      "budget_usd_b": 8,
+      "active": 17000,
+      "reserve": 24000,
+      "paramilitary": 7000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 11000, "note": "M1A2 Abrams" },
+        { "name": "Air Force", "personnel": 3000, "note": "F/A-18 Super Hornet, Eurofighter Typhoon" },
+        { "name": "Navy", "personnel": 2000, "note": "Coastal patrol craft" }
+      ],
+      "arsenal": { "tanks": 360, "combat_aircraft": 70, "naval": 40, "submarines": 0, "carriers": 0 },
+      "summary": "A wealthy Gulf monarchy rebuilt after the 1990 Iraqi invasion, well-equipped with US and European hardware and hosting major US Army prepositioned forces and Camp Arifjan."
+    },
+    "Lebanon": {
+      "tier": 3,
+      "budget_usd_b": 1,
+      "active": 80000,
+      "reserve": 0,
+      "paramilitary": 20000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 72000, "note": "Underfunded; sustained by US aid; operates beside Hezbollah" },
+        { "name": "Air Force", "personnel": 1500, "note": "A-29 Super Tucano light attack; helicopters" },
+        { "name": "Navy", "personnel": 1800, "note": "Coastal patrol" }
+      ],
+      "arsenal": { "tanks": 270, "combat_aircraft": 0, "naval": 10, "submarines": 0, "carriers": 0 },
+      "summary": "An under-resourced national army holding the state together amid economic collapse, operating alongside — and militarily overshadowed by — the heavily armed Hezbollah movement."
+    },
+    "Azerbaijan": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 65000,
+      "reserve": 300000,
+      "paramilitary": 15000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 57000, "note": "Victorious in the 2020 and 2023 Karabakh campaigns" },
+        { "name": "Air Force", "personnel": 8000, "note": "Drones (Bayraktar, Harop) proved decisive" },
+        { "name": "Navy", "personnel": 2000, "note": "Caspian Sea flotilla" }
+      ],
+      "arsenal": { "tanks": 570, "combat_aircraft": 60, "naval": 30, "submarines": 0, "carriers": 0 },
+      "summary": "An oil-funded force that decisively defeated Armenia in 2020 and retook Nagorno-Karabakh in 2023, pioneering the mass combat use of Turkish and Israeli drones; closely tied to Turkey and Israel."
+    },
+    "Armenia": {
+      "tier": 3,
+      "budget_usd_b": 1.5,
+      "active": 45000,
+      "reserve": 200000,
+      "paramilitary": 4000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 40000, "note": "Reorienting from Russia toward France and India" },
+        { "name": "Air Force", "personnel": 2000, "note": "Su-30SM; rebuilding after 2020/2023 losses" }
+      ],
+      "arsenal": { "tanks": 100, "combat_aircraft": 15, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "A small, landlocked force that lost Nagorno-Karabakh to Azerbaijan, now pivoting away from its traditional Russian alignment toward France and India for arms and security guarantees."
+    },
+    "Kazakhstan": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 39000,
+      "reserve": 0,
+      "paramilitary": 32000,
+      "nuclear": "None (relinquished Soviet arsenal in 1990s)",
+      "branches": [
+        { "name": "Ground Forces", "personnel": 20000, "note": "Largely Soviet-legacy armor" },
+        { "name": "Air Defence Forces", "personnel": 12000, "note": "Su-30SM, MiG-31" },
+        { "name": "Naval Forces", "personnel": 3000, "note": "Caspian Sea flotilla" }
+      ],
+      "arsenal": { "tanks": 300, "combat_aircraft": 110, "naval": 20, "submarines": 0, "carriers": 0 },
+      "summary": "Central Asia's largest and best-funded military, balancing ties between Russia, China and the West while gradually modernizing a predominantly Soviet-era force."
+    },
+    "Belarus": {
+      "tier": 3,
+      "budget_usd_b": 1,
+      "active": 48000,
+      "reserve": 290000,
+      "paramilitary": 110000,
+      "nuclear": "None (hosts Russian tactical nuclear weapons)",
+      "branches": [
+        { "name": "Army", "personnel": 25000, "note": "Soviet-legacy armor; staging ground for Russia" },
+        { "name": "Air Force & Air Defence", "personnel": 15000, "note": "Su-30SM; S-400" },
+        { "name": "Special Operations", "personnel": 6000, "note": "Elite rapid-reaction troops" }
+      ],
+      "arsenal": { "tanks": 530, "combat_aircraft": 100, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "A close Russian ally hosting Russian troops and tactical nuclear weapons, serving as a staging ground in the war on Ukraine while keeping its own forces largely out of direct combat."
+    },
+    "Republic of Serbia": {
+      "tier": 3,
+      "budget_usd_b": 1.5,
+      "active": 28000,
+      "reserve": 50000,
+      "paramilitary": 4000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 13000, "note": "M-84 tanks; the Balkans' strongest land force" },
+        { "name": "Air Force & Air Defence", "personnel": 5000, "note": "MiG-29; Rafale on order; Chinese HQ-22 SAM" },
+        { "name": "River Flotilla", "personnel": 1000, "note": "Danube patrol" }
+      ],
+      "arsenal": { "tanks": 230, "combat_aircraft": 20, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "The Balkans' strongest military, formally neutral but balancing Russia, China and the EU; buying French Rafale jets and Chinese air defenses amid recurring tensions with Kosovo."
+    },
+    "Romania": {
+      "tier": 3,
+      "budget_usd_b": 9,
+      "active": 70000,
+      "reserve": 50000,
+      "paramilitary": 57000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 35000, "note": "Acquiring M1 Abrams; frontline NATO state" },
+        { "name": "Air Force", "personnel": 11000, "note": "F-16; F-35A on order; Patriot" },
+        { "name": "Navy", "personnel": 7000, "note": "Black Sea; mine warfare near Ukraine" }
+      ],
+      "arsenal": { "tanks": 330, "combat_aircraft": 50, "naval": 40, "submarines": 0, "carriers": 0 },
+      "summary": "A frontline Black Sea NATO member modernizing rapidly with F-16s (and future F-35s), Patriot and HIMARS, hosting major NATO forces along the border with Ukraine."
+    },
+    "Switzerland": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 21000,
+      "reserve": 130000,
+      "paramilitary": 0,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 16000, "note": "Militia-based; wartime strength ~100k" },
+        { "name": "Air Force", "personnel": 5000, "note": "F/A-18; 36 F-35A on order; Patriot" }
+      ],
+      "arsenal": { "tanks": 130, "combat_aircraft": 40, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "A neutral, militia-based force built on universal conscription and rapid mobilization for territorial defense, now modernizing with F-35A fighters and Patriot air-defense systems."
+    },
+    "Belgium": {
+      "tier": 3,
+      "budget_usd_b": 7,
+      "active": 25000,
+      "reserve": 6000,
+      "paramilitary": 0,
+      "nuclear": "None (hosts US B61 under NATO sharing)",
+      "branches": [
+        { "name": "Land Component", "personnel": 10000, "note": "Retired its tanks; motorized infantry" },
+        { "name": "Air Component", "personnel": 5000, "note": "F-16 transitioning to F-35A" },
+        { "name": "Naval Component", "personnel": 1500, "note": "Mine warfare jointly with the Netherlands" }
+      ],
+      "arsenal": { "tanks": 0, "combat_aircraft": 45, "naval": 10, "submarines": 0, "carriers": 0 },
+      "summary": "A small NATO founding member that retired its tanks, specializing in mine-countermeasures with the Netherlands and transitioning from F-16 to F-35A; home to NATO and SHAPE headquarters."
+    },
+    "Denmark": {
+      "tier": 3,
+      "budget_usd_b": 9,
+      "active": 17000,
+      "reserve": 12000,
+      "paramilitary": 0,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 7000, "note": "Leopard 2; NATO Baltic deployments" },
+        { "name": "Navy", "personnel": 3000, "note": "Iver Huitfeldt frigates; Arctic/Greenland patrol" },
+        { "name": "Air Force", "personnel": 3000, "note": "F-35A replacing F-16" }
+      ],
+      "arsenal": { "tanks": 44, "combat_aircraft": 40, "naval": 30, "submarines": 0, "carriers": 0 },
+      "summary": "A NATO founder sharply increasing spending, with Arctic and North Atlantic responsibilities around Greenland and the Faroes, transitioning its fighter fleet to the F-35A."
+    },
+    "Morocco": {
+      "tier": 3,
+      "budget_usd_b": 5,
+      "active": 200000,
+      "reserve": 150000,
+      "paramilitary": 50000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 175000, "note": "Western Sahara conflict with the Polisario Front" },
+        { "name": "Air Force", "personnel": 13000, "note": "F-16V, Mirage F1; armed drones" },
+        { "name": "Navy", "personnel": 8000, "note": "FREMM frigate; Atlantic & Mediterranean coasts" }
+      ],
+      "arsenal": { "tanks": 900, "combat_aircraft": 80, "naval": 60, "submarines": 0, "carriers": 0 },
+      "summary": "A major North African military locked in the long Western Sahara dispute and an arms race with neighboring Algeria, acquiring upgraded F-16Vs, Abrams tanks and Turkish and Israeli drones."
+    },
+    "Ethiopia": {
+      "tier": 3,
+      "budget_usd_b": 1,
+      "active": 160000,
+      "reserve": 0,
+      "paramilitary": 0,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Ground Forces", "personnel": 145000, "note": "Rebuilding after the 2020-2022 Tigray war" },
+        { "name": "Air Force", "personnel": 5000, "note": "Su-27; armed drones used extensively" }
+      ],
+      "arsenal": { "tanks": 400, "combat_aircraft": 60, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "One of Africa's largest armies, rebuilding after the devastating 2020-2022 Tigray war, making heavy use of armed drones and seeking renewed access to the sea via the Red Sea coast."
+    },
+    "Venezuela": {
+      "tier": 3,
+      "budget_usd_b": 2,
+      "active": 125000,
+      "reserve": 8000,
+      "paramilitary": 220000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 63000, "note": "Russian armor; regime-survival focus" },
+        { "name": "Navy", "personnel": 25000, "note": "Includes marines; two Type 209 submarines" },
+        { "name": "Air Force", "personnel": 11000, "note": "Su-30MK2 — the only Latin American operator" },
+        { "name": "National Guard", "personnel": 23000, "note": "Internal security; backs a vast Bolivarian militia" }
+      ],
+      "arsenal": { "tanks": 230, "combat_aircraft": 50, "naval": 40, "submarines": 2, "carriers": 0 },
+      "summary": "A Russian-equipped force — the only Latin American operator of Su-30 fighters — central to regime survival and backed by a vast Bolivarian militia, amid economic collapse and tension with Guyana over Essequibo."
+    },
+    "Chile": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 77000,
+      "reserve": 40000,
+      "paramilitary": 45000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 46000, "note": "Leopard 2A4 — Latin America's best-armored force" },
+        { "name": "Navy", "personnel": 19000, "note": "Type 23 frigates; Scorpène submarines" },
+        { "name": "Air Force", "personnel": 12000, "note": "F-16 fleet" }
+      ],
+      "arsenal": { "tanks": 140, "combat_aircraft": 45, "naval": 70, "submarines": 4, "carriers": 0 },
+      "summary": "One of Latin America's most professional and best-equipped militaries, historically funded by copper revenues, operating Leopard 2 tanks, F-16s and Scorpène submarines."
+    },
+    "Peru": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 81000,
+      "reserve": 188000,
+      "paramilitary": 77000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 46000, "note": "Aging T-55 armor; awaiting modernization" },
+        { "name": "Navy", "personnel": 24000, "note": "Six Type 209 submarines; Amazon riverine force" },
+        { "name": "Air Force", "personnel": 11000, "note": "Mirage 2000, MiG-29; new fighter sought" }
+      ],
+      "arsenal": { "tanks": 170, "combat_aircraft": 90, "naval": 60, "submarines": 6, "carriers": 0 },
+      "summary": "A sizeable Andean force with a mix of aging Soviet and Western equipment and six submarines, now seeking a new fighter fleet to replace its Cold War-era jets."
+    },
+    "New Zealand": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 9000,
+      "reserve": 2000,
+      "paramilitary": 0,
+      "nuclear": "None (nuclear-free zone since 1987)",
+      "branches": [
+        { "name": "Army", "personnel": 4500, "note": "Light force; peacekeeping & Pacific stability" },
+        { "name": "Navy", "personnel": 2200, "note": "ANZAC frigates; maritime patrol" },
+        { "name": "Air Force", "personnel": 2400, "note": "No combat jets; P-8 Poseidon, C-130J" }
+      ],
+      "arsenal": { "tanks": 0, "combat_aircraft": 0, "naval": 10, "submarines": 0, "carriers": 0 },
+      "summary": "A very small force with no combat aircraft, focused on maritime patrol, peacekeeping and Pacific stability in close partnership with Australia and the Five Eyes intelligence alliance."
     }
   }
 }
