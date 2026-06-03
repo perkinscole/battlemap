@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BATTLEMAP — Global Conflict Tracker</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="globe"></div>
+
+    <header id="hud-top">
+      <div class="brand">
+        <span class="brand-mark">◈</span>
+        <span class="brand-name">BATTLEMAP</span>
+        <span class="brand-sub">GLOBAL CONFLICT TRACKER</span>
+      </div>
+      <div id="status" class="status">INITIALIZING…</div>
+    </header>
+
+    <nav id="layers" class="panel">
+      <div class="panel-title">LAYERS</div>
+      <label class="layer-toggle" data-layer="battles">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-battle"></span>
+        <span class="layer-label">Battles &amp; Events</span>
+        <span class="layer-count" id="count-battles">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="groups">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-group"></span>
+        <span class="layer-label">Dangerous Groups</span>
+        <span class="layer-count" id="count-groups">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="spheres">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-sphere"></span>
+        <span class="layer-label">Spheres of Influence</span>
+        <span class="layer-count" id="count-spheres">—</span>
+      </label>
+      <div class="layer-divider">ARMS RACE</div>
+      <label class="layer-toggle" data-layer="manufacturers">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-mfr"></span>
+        <span class="layer-label">Arms Manufacturers</span>
+        <span class="layer-count" id="count-manufacturers">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="bases">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-base"></span>
+        <span class="layer-label">Military Bases</span>
+        <span class="layer-count" id="count-bases">—</span>
+      </label>
+      <label class="layer-toggle" data-layer="space">
+        <input type="checkbox" checked />
+        <span class="swatch swatch-space"></span>
+        <span class="layer-label">Space / Launch Sites</span>
+        <span class="layer-count" id="count-space">—</span>
+      </label>
+      <div class="panel-hint">Click any country for a military dossier</div>
+      <div class="panel-foot" id="data-age">—</div>
+    </nav>
+
+    <div id="tooltip" class="tooltip" aria-hidden="true"></div>
+
+    <aside id="detail" class="detail" aria-hidden="true">
+      <button id="detail-close" class="detail-close" aria-label="Close">✕</button>
+      <div id="detail-body"></div>
+    </aside>
+
+    <div id="legend" class="legend">
+      <span class="hint">drag to rotate · scroll to zoom · hover a marker · click to pin details</span>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

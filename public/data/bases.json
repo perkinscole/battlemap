@@ -1,0 +1,29 @@
+{
+  "note": "Selected major and overseas military bases from publicly available reporting. Coordinates are approximate. 'operator' uses Natural Earth ADMIN naming. Not an exhaustive list and not for operational use.",
+  "generated": "2026-06-02",
+  "bases": [
+    { "id": "b-ramstein", "name": "Ramstein Air Base", "operator": "United States of America", "host": "Germany", "lat": 49.44, "lng": 7.60, "type": "Air base", "note": "HQ of US Air Forces in Europe; main air-mobility hub for Europe, Africa & the Middle East." },
+    { "id": "b-aviano", "name": "Aviano Air Base", "operator": "United States of America", "host": "Italy", "lat": 46.03, "lng": 12.60, "type": "Air base", "note": "F-16 fighter wing; NATO southern-flank air power." },
+    { "id": "b-rota", "name": "Naval Station Rota", "operator": "United States of America", "host": "Spain", "lat": 36.62, "lng": -6.35, "type": "Naval base", "note": "Forward base for US Aegis BMD destroyers in Europe." },
+    { "id": "b-incirlik", "name": "Incirlik Air Base", "operator": "United States of America", "host": "Turkey", "lat": 37.00, "lng": 35.43, "type": "Air base", "note": "Stores US B61 nuclear bombs under NATO sharing." },
+    { "id": "b-aludeid", "name": "Al Udeid Air Base", "operator": "United States of America", "host": "Qatar", "lat": 25.12, "lng": 51.32, "type": "Air base", "note": "Forward HQ of US Central Command (CENTCOM) air operations." },
+    { "id": "b-naval5th", "name": "NSA Bahrain (5th Fleet)", "operator": "United States of America", "host": "Bahrain", "lat": 26.21, "lng": 50.61, "type": "Naval HQ", "note": "Home of the US Navy's 5th Fleet, covering the Gulf and Red Sea." },
+    { "id": "b-diego", "name": "Diego Garcia", "operator": "United States of America", "host": "United Kingdom", "lat": -7.31, "lng": 72.41, "type": "Joint base", "note": "Strategic Indian Ocean bomber & naval base (UK territory, US-operated)." },
+    { "id": "b-kadena", "name": "Kadena Air Base", "operator": "United States of America", "host": "Japan", "lat": 26.36, "lng": 127.77, "type": "Air base", "note": "Largest US air base in the Pacific, on Okinawa." },
+    { "id": "b-yokosuka", "name": "Fleet Activities Yokosuka", "operator": "United States of America", "host": "Japan", "lat": 35.29, "lng": 139.66, "type": "Naval base", "note": "Home port of the US 7th Fleet and a forward-deployed carrier." },
+    { "id": "b-humphreys", "name": "Camp Humphreys", "operator": "United States of America", "host": "South Korea", "lat": 36.96, "lng": 127.03, "type": "Army base", "note": "Largest overseas US military base; HQ of US Forces Korea." },
+    { "id": "b-guam", "name": "Andersen AFB / Naval Base Guam", "operator": "United States of America", "host": "United States of America", "lat": 13.58, "lng": 144.92, "type": "Joint base", "note": "Pacific bomber and submarine hub; 'tip of the spear' toward Asia." },
+    { "id": "b-djibouti-us", "name": "Camp Lemonnier", "operator": "United States of America", "host": "Djibouti", "lat": 11.55, "lng": 43.16, "type": "Joint base", "note": "Only permanent US base in Africa; counter-terror and Horn of Africa ops." },
+    { "id": "b-pearl", "name": "Pearl Harbor–Hickam", "operator": "United States of America", "host": "United States of America", "lat": 21.36, "lng": -157.95, "type": "Joint base", "note": "HQ of US Indo-Pacific Command and the Pacific Fleet." },
+    { "id": "b-norfolk", "name": "Naval Station Norfolk", "operator": "United States of America", "host": "United States of America", "lat": 36.95, "lng": -76.31, "type": "Naval base", "note": "World's largest naval base; home of the US Atlantic Fleet." },
+    { "id": "b-djibouti-cn", "name": "PLA Support Base Djibouti", "operator": "China", "host": "Djibouti", "lat": 11.59, "lng": 43.06, "type": "Naval base", "note": "China's first overseas military base, opened 2017." },
+    { "id": "b-ream", "name": "Ream Naval Base", "operator": "China", "host": "Cambodia", "lat": 10.52, "lng": 103.61, "type": "Naval base", "note": "Cambodian base widely reported as a forward facility for the PLA Navy." },
+    { "id": "b-fiery", "name": "Fiery Cross Reef", "operator": "China", "host": "China", "lat": 9.55, "lng": 112.89, "type": "Island outpost", "note": "Militarized artificial island in the South China Sea with a runway and missiles." },
+    { "id": "b-tartus", "name": "Tartus Naval Facility", "operator": "Russia", "host": "Syria", "lat": 34.90, "lng": 35.87, "type": "Naval base", "note": "Russia's only Mediterranean naval base; future uncertain after Assad's 2024 fall." },
+    { "id": "b-khmeimim", "name": "Khmeimim Air Base", "operator": "Russia", "host": "Syria", "lat": 35.41, "lng": 35.95, "type": "Air base", "note": "Russia's main air hub in the Middle East and gateway to Africa operations." },
+    { "id": "b-kaliningrad", "name": "Kaliningrad (Baltic Fleet)", "operator": "Russia", "host": "Russia", "lat": 54.71, "lng": 20.51, "type": "Naval/missile base", "note": "Heavily fortified exclave; Iskander missiles and the Baltic Fleet." },
+    { "id": "b-akrotiri", "name": "RAF Akrotiri", "operator": "United Kingdom", "host": "United Kingdom", "lat": 34.59, "lng": 32.99, "type": "Air base", "note": "UK sovereign base on Cyprus; staging for Middle East operations." },
+    { "id": "b-djibouti-fr", "name": "French Forces in Djibouti", "operator": "France", "host": "Djibouti", "lat": 11.55, "lng": 43.15, "type": "Joint base", "note": "France's largest overseas garrison; Red Sea and Indian Ocean reach." },
+    { "id": "b-abudhabi-fr", "name": "French Base (Abu Dhabi)", "operator": "France", "host": "United Arab Emirates", "lat": 24.47, "lng": 54.40, "type": "Joint base", "note": "France's Gulf foothold ('Camp de la Paix'), near the Strait of Hormuz." }
+  ]
+}

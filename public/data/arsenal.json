@@ -1,0 +1,640 @@
+{
+  "note": "Selected weapon systems with public-domain / Creative Commons imagery hotlinked from Wikimedia Commons. Specifications are approximate, from open sources. 'origin' and 'operators' use Natural Earth ADMIN naming for map joins.",
+  "generated": "2026-06-02",
+  "systems": [
+    {
+      "id": "w-f35",
+      "name": "F-35 Lightning II",
+      "category": "Stealth fighter",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "United Kingdom",
+        "Italy",
+        "Japan",
+        "South Korea",
+        "Israel",
+        "Australia",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "Finland",
+        "Canada",
+        "Germany"
+      ],
+      "role": "5th-gen multirole stealth fighter",
+      "stats": {
+        "Top speed": "Mach 1.6",
+        "Range": "~2,200 km",
+        "First flight": "2006",
+        "Unit cost": "~$80M"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35A_flight_%28cropped%29.jpg?width=480",
+      "description": "The most-produced stealth fighter and the backbone of Western air power. Comes in conventional (A), STOVL (B), and carrier (C) variants and fuses sensors into a single battlespace picture, acting as a quarterback for allied forces."
+    },
+    {
+      "id": "w-f22",
+      "name": "F-22 Raptor",
+      "category": "Stealth fighter",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America"
+      ],
+      "role": "Air-superiority stealth fighter",
+      "stats": {
+        "Top speed": "Mach 2.25",
+        "Range": "~3,000 km",
+        "Introduced": "2005",
+        "Built": "187"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/F-22_Raptor_edit1_%28cropped%29.jpg?width=480",
+      "description": "Widely regarded as the world's premier air-superiority fighter, combining stealth, supercruise, and thrust-vectoring. Export was banned by US law, so it serves only with the US Air Force."
+    },
+    {
+      "id": "w-su57",
+      "name": "Su-57 Felon",
+      "category": "Stealth fighter",
+      "origin": "Russia",
+      "operators": [
+        "Russia",
+        "Algeria"
+      ],
+      "role": "5th-gen multirole fighter",
+      "stats": {
+        "Top speed": "Mach 2",
+        "Range": "~3,500 km",
+        "Introduced": "2020",
+        "Built": "~30"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg?width=480",
+      "description": "Russia's first 'fifth-generation' fighter, emphasizing supermaneuverability and long-range missiles. Production has been slow, and its stealth credentials are debated, but it is Russia's most advanced combat aircraft."
+    },
+    {
+      "id": "w-j20",
+      "name": "J-20 Mighty Dragon",
+      "category": "Stealth fighter",
+      "origin": "China",
+      "operators": [
+        "China"
+      ],
+      "role": "5th-gen air-superiority fighter",
+      "stats": {
+        "Top speed": "Mach 2",
+        "Range": "~5,500 km",
+        "Introduced": "2017",
+        "Built": "200+"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/J-20_at_CCAS2022_%2820220827103424%29.jpg?width=480",
+      "description": "China's first stealth fighter and Asia's most numerous fifth-generation jet. A large, long-range design optimized to threaten high-value support aircraft and project air power across the Western Pacific."
+    },
+    {
+      "id": "w-rafale",
+      "name": "Dassault Rafale",
+      "category": "Multirole fighter",
+      "origin": "France",
+      "operators": [
+        "France",
+        "India",
+        "Egypt",
+        "Greece",
+        "United Arab Emirates",
+        "Indonesia"
+      ],
+      "role": "4.5-gen omnirole fighter",
+      "stats": {
+        "Top speed": "Mach 1.8",
+        "Range": "~3,700 km",
+        "Introduced": "2001",
+        "Unit cost": "~$80M"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafale_-_RIAT_2009_%283751416421%29.jpg?width=480",
+      "description": "France's versatile 'omnirole' fighter, able to fly air defense, strike, reconnaissance, and nuclear-delivery missions. A major export success across the Middle East and Asia."
+    },
+    {
+      "id": "w-typhoon",
+      "name": "Eurofighter Typhoon",
+      "category": "Multirole fighter",
+      "origin": "Germany",
+      "operators": [
+        "Germany",
+        "United Kingdom",
+        "Italy",
+        "Spain",
+        "Saudi Arabia"
+      ],
+      "role": "4.5-gen multirole fighter",
+      "stats": {
+        "Top speed": "Mach 2",
+        "Range": "~2,900 km",
+        "Introduced": "2003",
+        "Operators": "9 nations"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg?width=480",
+      "description": "A four-nation European fighter (UK, Germany, Italy, Spain) prized for agility and fast-climb interception. The mainstay air-superiority jet of several NATO air forces."
+    },
+    {
+      "id": "w-gripen",
+      "name": "Saab JAS 39 Gripen",
+      "category": "Multirole fighter",
+      "origin": "Sweden",
+      "operators": [
+        "Sweden",
+        "Brazil",
+        "South Africa",
+        "Thailand",
+        "Czechia"
+      ],
+      "role": "Lightweight multirole fighter",
+      "stats": {
+        "Top speed": "Mach 2",
+        "Range": "~3,200 km",
+        "Introduced": "1996",
+        "Note": "Road-base capable"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg?width=480",
+      "description": "A cost-effective Swedish fighter designed for dispersed operations from highways with minimal ground crew. Low operating cost has made it attractive to mid-size air forces worldwide."
+    },
+    {
+      "id": "w-f16",
+      "name": "F-16 Fighting Falcon",
+      "category": "Multirole fighter",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Turkey",
+        "Poland",
+        "Greece",
+        "Israel",
+        "Pakistan",
+        "Taiwan",
+        "South Korea",
+        "Ukraine",
+        "United Arab Emirates"
+      ],
+      "role": "Multirole fighter (most-produced jet)",
+      "stats": {
+        "Top speed": "Mach 2",
+        "Range": "~4,200 km",
+        "Introduced": "1978",
+        "Built": "4,600+"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/F-16_June_2008.jpg?width=480",
+      "description": "The workhorse of the Western world: agile, affordable, and endlessly upgraded since the 1970s. Operated by more than 25 nations, with new-build Block 70/72 jets still rolling off the line."
+    },
+    {
+      "id": "w-b2",
+      "name": "B-2 Spirit",
+      "category": "Strategic bomber",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America"
+      ],
+      "role": "Stealth strategic bomber",
+      "stats": {
+        "Range": "~11,000 km",
+        "Payload": "18,000 kg",
+        "Introduced": "1997",
+        "Built": "21"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg?width=480",
+      "description": "A flying-wing stealth bomber able to penetrate the densest air defenses and deliver nuclear or conventional bombs anywhere on Earth. Being succeeded by the new B-21 Raider."
+    },
+    {
+      "id": "w-tu160",
+      "name": "Tu-160 Blackjack",
+      "category": "Strategic bomber",
+      "origin": "Russia",
+      "operators": [
+        "Russia"
+      ],
+      "role": "Supersonic strategic bomber",
+      "stats": {
+        "Top speed": "Mach 2.05",
+        "Range": "~12,300 km",
+        "Payload": "40,000 kg",
+        "Introduced": "1987"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tupolev_Tu-160_RF-94109.jpg?width=480",
+      "description": "The largest and heaviest combat aircraft ever built, a swing-wing supersonic bomber that carries long-range cruise missiles. The backbone of Russia's airborne nuclear deterrent."
+    },
+    {
+      "id": "w-abrams",
+      "name": "M1 Abrams",
+      "category": "Main battle tank",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Saudi Arabia",
+        "Egypt",
+        "Australia",
+        "Poland",
+        "Ukraine"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~66 t",
+        "Gun": "120mm",
+        "Speed": "67 km/h",
+        "Introduced": "1980"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/M1A2_SEP_v3.jpg?width=480",
+      "description": "America's gas-turbine-powered main battle tank, combining heavy composite armor with a 120mm gun and advanced fire control. A benchmark of Western armored power for four decades."
+    },
+    {
+      "id": "w-leopard2",
+      "name": "Leopard 2",
+      "category": "Main battle tank",
+      "origin": "Germany",
+      "operators": [
+        "Germany",
+        "Poland",
+        "Greece",
+        "Spain",
+        "Turkey",
+        "Canada",
+        "Finland",
+        "Sweden",
+        "Ukraine"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~62 t",
+        "Gun": "120mm",
+        "Speed": "68 km/h",
+        "Introduced": "1979"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG?width=480",
+      "description": "Germany's hugely successful main battle tank, operated by a dozen-plus European armies. Renowned for its accurate 120mm gun, mobility, and crew protection — the de facto standard NATO tank."
+    },
+    {
+      "id": "w-t90",
+      "name": "T-90",
+      "category": "Main battle tank",
+      "origin": "Russia",
+      "operators": [
+        "Russia",
+        "India",
+        "Algeria",
+        "Egypt",
+        "Vietnam"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~48 t",
+        "Gun": "125mm",
+        "Speed": "60 km/h",
+        "Introduced": "1992"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/T-90M.jpg?width=480",
+      "description": "Russia's frontline tank, lighter than Western designs but fitted with a 125mm autoloading gun, reactive armor, and active-protection systems. The modernized T-90M is its most capable variant."
+    },
+    {
+      "id": "w-k2",
+      "name": "K2 Black Panther",
+      "category": "Main battle tank",
+      "origin": "South Korea",
+      "operators": [
+        "South Korea",
+        "Poland"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~55 t",
+        "Gun": "120mm",
+        "Speed": "70 km/h",
+        "Introduced": "2014"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg?width=480",
+      "description": "A cutting-edge South Korean tank with an autoloader, active protection, and an in-arm suspension that lets it 'kneel.' A major export, with large orders from Poland driving a new production line in Europe."
+    },
+    {
+      "id": "w-challenger2",
+      "name": "Challenger 2",
+      "category": "Main battle tank",
+      "origin": "United Kingdom",
+      "operators": [
+        "United Kingdom",
+        "Ukraine"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~64 t",
+        "Gun": "120mm rifled",
+        "Speed": "59 km/h",
+        "Introduced": "1998"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Challenger_2_Main_Battle_Tank_patrolling_outside_Basra%2C_Iraq_MOD_45148325.jpg?width=480",
+      "description": "Britain's heavily armored main battle tank, unusual for retaining a rifled main gun. Famed for its protection — including a tank that survived numerous hits in Iraq — and being upgraded to the Challenger 3 standard."
+    },
+    {
+      "id": "w-merkava",
+      "name": "Merkava",
+      "category": "Main battle tank",
+      "origin": "Israel",
+      "operators": [
+        "Israel"
+      ],
+      "role": "Main battle tank",
+      "stats": {
+        "Weight": "~65 t",
+        "Gun": "120mm",
+        "Speed": "64 km/h",
+        "Introduced": "1979"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Merkava-Mk4m-whiteback01.jpg?width=480",
+      "description": "Israel's indigenous tank, uniquely designed with a front-mounted engine to protect the crew and a rear hatch for resupply or carrying troops. The Mk4 integrates the Trophy active-protection system."
+    },
+    {
+      "id": "w-ford",
+      "name": "Gerald R. Ford-class carrier",
+      "category": "Aircraft carrier",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America"
+      ],
+      "role": "Nuclear supercarrier",
+      "stats": {
+        "Displacement": "~100,000 t",
+        "Aircraft": "75+",
+        "Crew": "~4,500",
+        "Propulsion": "2 reactors"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bow_view_of_USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG?width=480",
+      "description": "The world's largest and most advanced warship, a nuclear-powered supercarrier using electromagnetic catapults to launch aircraft. Each one is a mobile sovereign airbase and the centerpiece of US power projection."
+    },
+    {
+      "id": "w-qe",
+      "name": "Queen Elizabeth-class carrier",
+      "category": "Aircraft carrier",
+      "origin": "United Kingdom",
+      "operators": [
+        "United Kingdom"
+      ],
+      "role": "STOVL aircraft carrier",
+      "stats": {
+        "Displacement": "~65,000 t",
+        "Aircraft": "~40",
+        "Crew": "~700",
+        "Introduced": "2017"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS_Queen_Elizabeth_and_HMS_Prince_of_Wales_meet_at_sea_for_the_first_time.jpg?width=480",
+      "description": "The Royal Navy's two large carriers (Queen Elizabeth and Prince of Wales), operating F-35B jets from a ski-jump deck. They restored Britain's carrier strike capability after a decade-long gap."
+    },
+    {
+      "id": "w-type055",
+      "name": "Type 055 destroyer",
+      "category": "Guided-missile destroyer",
+      "origin": "China",
+      "operators": [
+        "China"
+      ],
+      "role": "Large guided-missile destroyer (cruiser)",
+      "stats": {
+        "Displacement": "~13,000 t",
+        "VLS cells": "112",
+        "Introduced": "2020",
+        "Built": "8+"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/PLANS_Nanchang_%28DDG-101%29_20211021.jpg?width=480",
+      "description": "China's largest surface combatant, a cruiser-sized destroyer with 112 missile cells. It escorts carrier groups and signals the PLA Navy's leap into blue-water operations."
+    },
+    {
+      "id": "w-burke",
+      "name": "Arleigh Burke-class destroyer",
+      "category": "Guided-missile destroyer",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Japan",
+        "South Korea",
+        "Australia"
+      ],
+      "role": "Aegis guided-missile destroyer",
+      "stats": {
+        "Displacement": "~9,500 t",
+        "VLS cells": "96",
+        "Introduced": "1991",
+        "Built": "70+"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg?width=480",
+      "description": "The most-produced large surface warship of the post-Cold-War era. Its Aegis combat system makes it equally capable of air defense, anti-submarine, strike, and ballistic-missile-defense missions; allied navies field derivatives."
+    },
+    {
+      "id": "w-virginia",
+      "name": "Virginia-class submarine",
+      "category": "Attack submarine",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Australia"
+      ],
+      "role": "Nuclear attack submarine (SSN)",
+      "stats": {
+        "Displacement": "~7,800 t",
+        "Speed": "25+ kn",
+        "Armament": "Tomahawk + torpedoes",
+        "Introduced": "2004"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg?width=480",
+      "description": "America's frontline nuclear-powered attack submarine, carrying Tomahawk cruise missiles and special-operations payloads. Australia is set to acquire Virginia boats under the AUKUS pact."
+    },
+    {
+      "id": "w-patriot",
+      "name": "MIM-104 Patriot",
+      "category": "Air & missile defense",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Germany",
+        "Japan",
+        "South Korea",
+        "Saudi Arabia",
+        "Poland",
+        "Israel",
+        "Ukraine",
+        "Greece",
+        "Taiwan",
+        "Netherlands"
+      ],
+      "role": "Long-range SAM / ballistic-missile defense",
+      "stats": {
+        "Range": "up to ~160 km",
+        "Targets": "aircraft, cruise & ballistic missiles",
+        "Introduced": "1984"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg?width=480",
+      "description": "The West's standard long-range air-defense system, combat-proven against ballistic missiles over Ukraine, Israel, and the Gulf. Its PAC-3 interceptors destroy incoming missiles by direct impact."
+    },
+    {
+      "id": "w-s400",
+      "name": "S-400 Triumf",
+      "category": "Air & missile defense",
+      "origin": "Russia",
+      "operators": [
+        "Russia",
+        "China",
+        "India",
+        "Turkey",
+        "Algeria"
+      ],
+      "role": "Long-range SAM system",
+      "stats": {
+        "Range": "up to ~400 km",
+        "Targets": "aircraft, cruise & ballistic missiles",
+        "Introduced": "2007"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG?width=480",
+      "description": "Russia's premier long-range air-defense system, with multiple missile types covering very long ranges. Its export — notably to NATO member Turkey — triggered major diplomatic friction with the US."
+    },
+    {
+      "id": "w-irondome",
+      "name": "Iron Dome",
+      "category": "Air & missile defense",
+      "origin": "Israel",
+      "operators": [
+        "Israel",
+        "United States of America"
+      ],
+      "role": "Short-range rocket/artillery defense",
+      "stats": {
+        "Range": "4-70 km",
+        "Interceptor": "Tamir",
+        "Success rate": "~90% (claimed)",
+        "Introduced": "2011"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/IDF_Iron_Dome_2021.jpg?width=480",
+      "description": "Israel's short-range defense shield, which intercepts incoming rockets and artillery only if they threaten populated areas — letting harmless rounds fall. It has reshaped how states defend against rocket barrages."
+    },
+    {
+      "id": "w-himars",
+      "name": "M142 HIMARS",
+      "category": "Rocket artillery",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "Poland",
+        "Ukraine",
+        "Romania",
+        "Australia"
+      ],
+      "role": "Precision rocket artillery",
+      "stats": {
+        "Range": "~80 km (GMLRS) / 300 km (ATACMS)",
+        "Wheels": "6x6 truck",
+        "Introduced": "2010"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/HIMARS_-_missile_launched.jpg?width=480",
+      "description": "A wheeled, highly mobile precision rocket launcher that fires a pod of guided rockets then quickly relocates ('shoot and scoot'). It became iconic in Ukraine for striking Russian depots and command posts."
+    },
+    {
+      "id": "w-tomahawk",
+      "name": "Tomahawk",
+      "category": "Cruise missile",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "United Kingdom",
+        "Australia",
+        "Japan",
+        "Netherlands"
+      ],
+      "role": "Long-range land-attack cruise missile",
+      "stats": {
+        "Range": "~1,600 km",
+        "Speed": "~880 km/h",
+        "Warhead": "~450 kg",
+        "Introduced": "1983"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomahawk_Block_IV_cruise_missile.jpg?width=480",
+      "description": "The US Navy's long-range precision strike weapon, launched from ships and submarines to hit targets deep inland. Often the opening salvo of US military campaigns since 1991."
+    },
+    {
+      "id": "w-javelin",
+      "name": "FGM-148 Javelin",
+      "category": "Anti-tank missile",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "United Kingdom",
+        "Ukraine",
+        "Australia",
+        "Taiwan",
+        "Norway",
+        "France"
+      ],
+      "role": "Fire-and-forget anti-tank missile",
+      "stats": {
+        "Range": "~2,500-4,000 m",
+        "Guidance": "imaging infrared",
+        "Attack": "top-down",
+        "Introduced": "1996"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Javelin_with_checkout_equipment.jpg?width=480",
+      "description": "A shoulder-fired, fire-and-forget anti-tank missile that climbs then dives onto a tank's thin top armor. It became a symbol of Ukrainian resistance in the opening weeks of Russia's 2022 invasion."
+    },
+    {
+      "id": "w-tb2",
+      "name": "Bayraktar TB2",
+      "category": "Combat drone",
+      "origin": "Turkey",
+      "operators": [
+        "Turkey",
+        "Ukraine",
+        "Poland",
+        "Pakistan",
+        "Azerbaijan",
+        "Libya"
+      ],
+      "role": "Medium-altitude combat UAV",
+      "stats": {
+        "Endurance": "~27 h",
+        "Payload": "150 kg (4 munitions)",
+        "Unit cost": "~$5M",
+        "Introduced": "2014"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayraktar_TB2_Runway.jpg?width=480",
+      "description": "A relatively cheap Turkish armed drone that punched far above its price in Libya, Nagorno-Karabakh, and Ukraine. It helped make precision air power affordable for smaller militaries and reshaped the drone market."
+    },
+    {
+      "id": "w-mq9",
+      "name": "MQ-9 Reaper",
+      "category": "Combat drone",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America",
+        "United Kingdom",
+        "France",
+        "Italy",
+        "Netherlands",
+        "India"
+      ],
+      "role": "Hunter-killer UAV",
+      "stats": {
+        "Endurance": "~27 h",
+        "Payload": "1,700 kg",
+        "Ceiling": "15,000 m",
+        "Introduced": "2007"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MQ-9_Reaper_UAV_%28cropped%29.jpg?width=480",
+      "description": "A large 'hunter-killer' drone able to loiter for a day before striking with Hellfire missiles and bombs. The mainstay of US and allied persistent surveillance-and-strike operations for two decades."
+    },
+    {
+      "id": "w-minuteman",
+      "name": "LGM-30 Minuteman III",
+      "category": "ICBM",
+      "origin": "United States of America",
+      "operators": [
+        "United States of America"
+      ],
+      "role": "Land-based intercontinental ballistic missile",
+      "stats": {
+        "Range": "~13,000 km",
+        "Speed": "~Mach 23",
+        "Warhead": "nuclear (MIRV-capable)",
+        "Introduced": "1970"
+      },
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/LGM-30-Minuteman-II.jpg?width=480",
+      "description": "The land leg of the US nuclear triad: silo-based ICBMs kept on alert across the American Midwest for over 50 years. They are slated for replacement by the new LGM-35 Sentinel."
+    }
+  ]
+}

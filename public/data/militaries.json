@@ -1,0 +1,617 @@
+{
+  "note": "Approximate armed-forces figures for visualization, compiled from publicly reported open sources (IISS Military Balance, SIPRI, Global Firepower, national MoDs), ~2024-2025. Personnel and equipment counts are estimates and change frequently. Keyed by Natural Earth ADMIN name. Not an official order of battle.",
+  "generated": "2026-06-02",
+  "countries": {
+    "United States of America": {
+      "tier": 1,
+      "budget_usd_b": 916,
+      "active": 1320000,
+      "reserve": 800000,
+      "paramilitary": 0,
+      "nuclear": "≈5,000 warheads (triad)",
+      "branches": [
+        { "name": "Army", "personnel": 452000, "note": "Largest land force; 10 active divisions, ABCTs" },
+        { "name": "Navy", "personnel": 333000, "note": "11 carrier strike groups, ~290 deployable ships" },
+        { "name": "Air Force", "personnel": 320000, "note": "~5,200 aircraft incl. F-35/F-22, B-2/B-21" },
+        { "name": "Marine Corps", "personnel": 172000, "note": "Expeditionary force; MEUs afloat worldwide" },
+        { "name": "Space Force", "personnel": 9000, "note": "Established 2019; orbital & missile warning" },
+        { "name": "Coast Guard", "personnel": 41000, "note": "Maritime law enforcement & defense" }
+      ],
+      "arsenal": { "tanks": 4600, "combat_aircraft": 2700, "naval": 480, "submarines": 67, "carriers": 11 },
+      "summary": "The world's pre-eminent military: unmatched power projection via carrier groups, a global base network, the largest air force, and a modernizing nuclear triad. Defense budget exceeds the next ten nations combined."
+    },
+    "China": {
+      "tier": 1,
+      "budget_usd_b": 296,
+      "active": 2035000,
+      "reserve": 510000,
+      "paramilitary": 660000,
+      "nuclear": "≈600 warheads, rapidly expanding",
+      "branches": [
+        { "name": "PLA Ground Force", "personnel": 965000, "note": "World's largest standing army" },
+        { "name": "PLA Navy (PLAN)", "personnel": 260000, "note": "Largest navy by hull count; 3 carriers" },
+        { "name": "PLA Air Force", "personnel": 395000, "note": "J-20 stealth fighters, expanding bomber force" },
+        { "name": "PLA Rocket Force", "personnel": 120000, "note": "Conventional + nuclear missile force" },
+        { "name": "Aerospace / Cyberspace Forces", "personnel": 175000, "note": "Space, cyber, EW (2024 reorg)" }
+      ],
+      "arsenal": { "tanks": 5000, "combat_aircraft": 1900, "naval": 730, "submarines": 61, "carriers": 3 },
+      "summary": "The fastest-growing major military, fielding the world's largest navy by ship count and an expanding nuclear arsenal. Focused on anti-access/area-denial in the Western Pacific and a 2027 readiness milestone for Taiwan contingencies."
+    },
+    "Russia": {
+      "tier": 1,
+      "budget_usd_b": 109,
+      "active": 1320000,
+      "reserve": 2000000,
+      "paramilitary": 250000,
+      "nuclear": "≈5,580 warheads (largest stockpile)",
+      "branches": [
+        { "name": "Ground Forces", "personnel": 550000, "note": "Expanded since 2022; heavy attrition in Ukraine" },
+        { "name": "Navy", "personnel": 150000, "note": "Strong submarine arm; surface fleet aging" },
+        { "name": "Aerospace Forces (VKS)", "personnel": 165000, "note": "Air force + air defense + space" },
+        { "name": "Strategic Rocket Forces", "personnel": 50000, "note": "Land-based ICBMs (Yars, Sarmat)" },
+        { "name": "Airborne (VDV)", "personnel": 45000, "note": "Elite rapid-deployment troops" }
+      ],
+      "arsenal": { "tanks": 13000, "combat_aircraft": 1500, "naval": 420, "submarines": 65, "carriers": 1 },
+      "summary": "Holds the world's largest nuclear stockpile and vast equipment reserves, but conventional forces are degraded and reconstituting after heavy losses in Ukraine. Doctrine leans on artillery, missiles, and nuclear deterrence."
+    },
+    "India": {
+      "tier": 2,
+      "budget_usd_b": 86,
+      "active": 1450000,
+      "reserve": 1155000,
+      "paramilitary": 2530000,
+      "nuclear": "≈170 warheads",
+      "branches": [
+        { "name": "Army", "personnel": 1230000, "note": "Among the largest armies; two-front posture" },
+        { "name": "Navy", "personnel": 75000, "note": "2 carriers; Indian Ocean blue-water ambitions" },
+        { "name": "Air Force", "personnel": 145000, "note": "Rafale, Su-30MKI; indigenous Tejas" }
+      ],
+      "arsenal": { "tanks": 4600, "combat_aircraft": 730, "naval": 295, "submarines": 18, "carriers": 2 },
+      "summary": "A rising power balancing borders with China and Pakistan. Large manpower, a growing blue-water navy, and an indigenous defense push, though reliant on a mix of Russian, French, and domestic systems."
+    },
+    "United Kingdom": {
+      "tier": 2,
+      "budget_usd_b": 75,
+      "active": 138000,
+      "reserve": 32000,
+      "paramilitary": 0,
+      "nuclear": "≈225 warheads (sub-launched only)",
+      "branches": [
+        { "name": "British Army", "personnel": 76000, "note": "Smallest in modern history; high readiness" },
+        { "name": "Royal Navy", "personnel": 33000, "note": "2 Queen Elizabeth-class carriers; Trident subs" },
+        { "name": "Royal Air Force", "personnel": 29000, "note": "Typhoon, F-35B" }
+      ],
+      "arsenal": { "tanks": 215, "combat_aircraft": 250, "naval": 75, "submarines": 10, "carriers": 2 },
+      "summary": "A high-end expeditionary force with two carriers, a continuous at-sea nuclear deterrent, and deep NATO and Five Eyes integration. Quality and reach over mass."
+    },
+    "France": {
+      "tier": 2,
+      "budget_usd_b": 64,
+      "active": 205000,
+      "reserve": 41000,
+      "paramilitary": 100000,
+      "nuclear": "≈290 warheads (independent triad-lite)",
+      "branches": [
+        { "name": "Army", "personnel": 119000, "note": "Leclerc tanks; Sahel/Africa expeditionary record" },
+        { "name": "Navy", "personnel": 37000, "note": "Nuclear carrier Charles de Gaulle; SSBNs" },
+        { "name": "Air & Space Force", "personnel": 41000, "note": "Rafale; airborne nuclear (ASMP-A)" }
+      ],
+      "arsenal": { "tanks": 215, "combat_aircraft": 250, "naval": 120, "submarines": 9, "carriers": 1 },
+      "summary": "Europe's most autonomous military, with an independent nuclear deterrent (air + sea), a nuclear-powered carrier, and the continent's strongest defense-industrial base alongside expeditionary experience."
+    },
+    "Germany": {
+      "tier": 2,
+      "budget_usd_b": 88,
+      "active": 181000,
+      "reserve": 34000,
+      "paramilitary": 0,
+      "nuclear": "None (hosts US B61 under NATO sharing)",
+      "branches": [
+        { "name": "Heer (Army)", "personnel": 62000, "note": "Leopard 2; leads NATO Brigade in Lithuania" },
+        { "name": "Marine (Navy)", "personnel": 16000, "note": "Frigates, Type 212 AIP subs" },
+        { "name": "Luftwaffe", "personnel": 27000, "note": "Eurofighter; F-35 on order" }
+      ],
+      "arsenal": { "tanks": 300, "combat_aircraft": 230, "naval": 80, "submarines": 6, "carriers": 0 },
+      "summary": "Europe's largest economy, rearming after decades of underinvestment via a €100bn special fund (Zeitenwende). Anchor of NATO's eastern reinforcement but recovering readiness gaps."
+    },
+    "Japan": {
+      "tier": 2,
+      "budget_usd_b": 53,
+      "active": 247000,
+      "reserve": 56000,
+      "paramilitary": 14000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Ground Self-Defense Force", "personnel": 141000, "note": "Island-defense reorientation toward SW Japan" },
+        { "name": "Maritime SDF", "personnel": 45000, "note": "Among Asia's strongest navies; Izumo carriers" },
+        { "name": "Air SDF", "personnel": 47000, "note": "F-35A/B; F-15J" }
+      ],
+      "arsenal": { "tanks": 570, "combat_aircraft": 320, "naval": 155, "submarines": 22, "carriers": 2 },
+      "summary": "A high-tech force shifting from pure self-defense to counterstrike capability amid Chinese and North Korean pressure. Converting helicopter destroyers to F-35B carriers and doubling defense spending toward 2% of GDP."
+    },
+    "South Korea": {
+      "tier": 2,
+      "budget_usd_b": 48,
+      "active": 500000,
+      "reserve": 3100000,
+      "paramilitary": 3000000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 365000, "note": "Conscript-based; faces DMZ standoff" },
+        { "name": "Navy", "personnel": 70000, "note": "Includes Marine Corps; Aegis destroyers" },
+        { "name": "Air Force", "personnel": 65000, "note": "F-35A; indigenous KF-21 program" }
+      ],
+      "arsenal": { "tanks": 2500, "combat_aircraft": 590, "naval": 230, "submarines": 22, "carriers": 0 },
+      "summary": "A large, technologically advanced force on permanent high alert against North Korea, with a booming defense-export industry (K2 tanks, K9 howitzers, FA-50 jets) and the indigenous KF-21 fighter."
+    },
+    "North Korea": {
+      "tier": 3,
+      "budget_usd_b": 4,
+      "active": 1280000,
+      "reserve": 600000,
+      "paramilitary": 5700000,
+      "nuclear": "≈50 warheads + ICBM program",
+      "branches": [
+        { "name": "Korean People's Army", "personnel": 1100000, "note": "World's 4th-largest army; mostly legacy gear" },
+        { "name": "Navy", "personnel": 60000, "note": "Coastal; midget & ballistic-missile subs" },
+        { "name": "Air Force", "personnel": 110000, "note": "Largely obsolete Soviet-era aircraft" },
+        { "name": "Strategic Rocket Force", "personnel": 10000, "note": "ICBMs (Hwasong-17/18), nuclear program" }
+      ],
+      "arsenal": { "tanks": 3500, "combat_aircraft": 550, "naval": 470, "submarines": 35, "carriers": 0 },
+      "summary": "A heavily militarized state with massive manpower but obsolete conventional equipment. Its strategic value lies in nuclear weapons, ICBMs, artillery massed against Seoul, and a large special-operations force."
+    },
+    "Israel": {
+      "tier": 2,
+      "budget_usd_b": 27,
+      "active": 170000,
+      "reserve": 465000,
+      "paramilitary": 8000,
+      "nuclear": "≈90 warheads (undeclared)",
+      "branches": [
+        { "name": "Ground Forces", "personnel": 126000, "note": "Merkava tanks; Namer APCs" },
+        { "name": "Navy", "personnel": 9500, "note": "Dolphin subs (2nd-strike), Sa'ar corvettes" },
+        { "name": "Air Force", "personnel": 34000, "note": "F-35I 'Adir', F-15I; world-class" }
+      ],
+      "arsenal": { "tanks": 1300, "combat_aircraft": 340, "naval": 65, "submarines": 5, "carriers": 0 },
+      "summary": "A small but elite force built on rapid reserve mobilization, qualitative edge, and multi-layered missile defense (Iron Dome, David's Sling, Arrow). Possesses an undeclared nuclear deterrent and a top-tier intelligence apparatus."
+    },
+    "Iran": {
+      "tier": 2,
+      "budget_usd_b": 10,
+      "active": 610000,
+      "reserve": 350000,
+      "paramilitary": 220000,
+      "nuclear": "None (threshold; advanced enrichment)",
+      "branches": [
+        { "name": "Artesh (Regular Army)", "personnel": 350000, "note": "Conventional land/air/sea forces" },
+        { "name": "IRGC", "personnel": 190000, "note": "Parallel force; missiles, Quds Force, proxies" },
+        { "name": "IRGC Navy", "personnel": 20000, "note": "Swarm small-boat tactics in the Gulf" },
+        { "name": "Basij", "personnel": 90000, "note": "Mobilizable paramilitary militia" }
+      ],
+      "arsenal": { "tanks": 1700, "combat_aircraft": 310, "naval": 100, "submarines": 19, "carriers": 0 },
+      "summary": "Compensates for an aging conventional military and air force with the Middle East's largest ballistic-missile arsenal, attack drones, and a network of regional proxy forces (the 'Axis of Resistance')."
+    },
+    "Turkey": {
+      "tier": 2,
+      "budget_usd_b": 40,
+      "active": 355000,
+      "reserve": 380000,
+      "paramilitary": 156000,
+      "nuclear": "None (hosts US B61 under NATO sharing)",
+      "branches": [
+        { "name": "Land Forces", "personnel": 260000, "note": "Second-largest army in NATO" },
+        { "name": "Naval Forces", "personnel": 45000, "note": "TCG Anadolu drone carrier; indigenous frigates" },
+        { "name": "Air Force", "personnel": 50000, "note": "F-16 fleet; indigenous KAAN 5th-gen in test" }
+      ],
+      "arsenal": { "tanks": 2400, "combat_aircraft": 290, "naval": 150, "submarines": 13, "carriers": 1 },
+      "summary": "NATO's second-largest army and a rising drone power (Bayraktar TB2/Akıncı). A fast-growing, increasingly indigenous defense industry — drones, the Altay tank, the KAAN fighter, and a drone carrier — underpins strategic autonomy."
+    },
+    "Saudi Arabia": {
+      "tier": 2,
+      "budget_usd_b": 75,
+      "active": 257000,
+      "reserve": 0,
+      "paramilitary": 24000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Royal Saudi Land Forces", "personnel": 75000, "note": "M1A2 Abrams; armored brigades" },
+        { "name": "National Guard (SANG)", "personnel": 100000, "note": "Parallel force guarding the regime" },
+        { "name": "Royal Saudi Air Force", "personnel": 35000, "note": "F-15SA, Typhoon; among region's best-equipped" },
+        { "name": "Navy", "personnel": 14000, "note": "Two coasts; new frigates" }
+      ],
+      "arsenal": { "tanks": 1060, "combat_aircraft": 350, "naval": 60, "submarines": 0, "carriers": 0 },
+      "summary": "One of the world's top defense spenders, lavishly equipped with Western hardware. Capability is constrained by manpower quality and sustainment; heavily invested in missile defense against Iran and Houthi threats."
+    },
+    "Pakistan": {
+      "tier": 2,
+      "budget_usd_b": 11,
+      "active": 654000,
+      "reserve": 550000,
+      "paramilitary": 290000,
+      "nuclear": "≈170 warheads",
+      "branches": [
+        { "name": "Army", "personnel": 560000, "note": "India-focused; al-Khalid tanks" },
+        { "name": "Navy", "personnel": 36000, "note": "Acquiring Chinese frigates & subs" },
+        { "name": "Air Force", "personnel": 70000, "note": "JF-17 (with China), J-10C, F-16" }
+      ],
+      "arsenal": { "tanks": 2500, "combat_aircraft": 410, "naval": 120, "submarines": 8, "carriers": 0 },
+      "summary": "A nuclear-armed state with a large army postured against India and deepening defense ties with China (the JF-17 and J-10C). Develops tactical nuclear weapons to offset India's conventional edge."
+    },
+    "Italy": {
+      "tier": 2,
+      "budget_usd_b": 34,
+      "active": 165000,
+      "reserve": 18000,
+      "paramilitary": 175000,
+      "nuclear": "None (hosts US B61 under NATO sharing)",
+      "branches": [
+        { "name": "Army", "personnel": 96000, "note": "Ariete tanks; expeditionary deployments" },
+        { "name": "Navy", "personnel": 30000, "note": "Cavour & Trieste carriers; F-35B" },
+        { "name": "Air Force", "personnel": 39000, "note": "Eurofighter, F-35A/B" }
+      ],
+      "arsenal": { "tanks": 200, "combat_aircraft": 230, "naval": 180, "submarines": 8, "carriers": 2 },
+      "summary": "A capable NATO and Mediterranean power with two light carriers, F-35s, and a strong naval-industrial base (Fincantieri, Leonardo). Active in Mediterranean, Balkan, and African stabilization missions."
+    },
+    "Brazil": {
+      "tier": 3,
+      "budget_usd_b": 23,
+      "active": 360000,
+      "reserve": 1340000,
+      "paramilitary": 395000,
+      "nuclear": "None (pursuing nuclear-powered sub)",
+      "branches": [
+        { "name": "Army", "personnel": 215000, "note": "Largest in Latin America; Amazon focus" },
+        { "name": "Navy", "personnel": 80000, "note": "Building nuclear-powered submarine (PROSUB)" },
+        { "name": "Air Force", "personnel": 65000, "note": "Gripen E (with Sweden); Embraer KC-390" }
+      ],
+      "arsenal": { "tanks": 440, "combat_aircraft": 90, "naval": 110, "submarines": 6, "carriers": 0 },
+      "summary": "South America's dominant military power, with a growing indigenous industry (Embraer) and an ambitious program to build a nuclear-powered attack submarine. Focused on Amazon and South Atlantic sovereignty."
+    },
+    "Australia": {
+      "tier": 2,
+      "budget_usd_b": 33,
+      "active": 59000,
+      "reserve": 30000,
+      "paramilitary": 0,
+      "nuclear": "None (AUKUS nuclear-sub recipient)",
+      "branches": [
+        { "name": "Army", "personnel": 30000, "note": "M1A2 Abrams; littoral focus" },
+        { "name": "Navy", "personnel": 16000, "note": "Hobart destroyers; future AUKUS SSNs" },
+        { "name": "Air Force", "personnel": 13000, "note": "F-35A, Super Hornet, E-7 Wedgetail" }
+      ],
+      "arsenal": { "tanks": 75, "combat_aircraft": 100, "naval": 45, "submarines": 6, "carriers": 0 },
+      "summary": "A small, high-end force and key US ally. Under AUKUS it will acquire nuclear-powered submarines, reorienting toward long-range deterrence and Indo-Pacific power projection."
+    },
+    "Egypt": {
+      "tier": 2,
+      "budget_usd_b": 5,
+      "active": 440000,
+      "reserve": 480000,
+      "paramilitary": 300000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 310000, "note": "M1A1 Abrams; large conscript force" },
+        { "name": "Navy", "personnel": 20000, "note": "Two Mistral helicopter carriers; FREMM frigates" },
+        { "name": "Air Force", "personnel": 30000, "note": "F-16, Rafale, MiG-29M" }
+      ],
+      "arsenal": { "tanks": 3700, "combat_aircraft": 580, "naval": 245, "submarines": 8, "carriers": 2 },
+      "summary": "The Arab world's largest army, equipped with a diverse mix of US, French, and Russian hardware. Controls the strategically vital Suez Canal and fields two amphibious assault carriers."
+    },
+    "Indonesia": {
+      "tier": 3,
+      "budget_usd_b": 25,
+      "active": 400000,
+      "reserve": 400000,
+      "paramilitary": 280000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 300000, "note": "Territorial structure across the archipelago" },
+        { "name": "Navy", "personnel": 75000, "note": "Archipelagic defense; expanding submarine arm" },
+        { "name": "Air Force", "personnel": 30000, "note": "Rafale on order; F-16, Su-30" }
+      ],
+      "arsenal": { "tanks": 330, "combat_aircraft": 110, "naval": 245, "submarines": 4, "carriers": 0 },
+      "summary": "Southeast Asia's largest military, modernizing to secure a vast archipelago and the South China Sea approaches. Ordered Rafale jets and is expanding its submarine and frigate fleets."
+    },
+    "Ukraine": {
+      "tier": 2,
+      "budget_usd_b": 65,
+      "active": 900000,
+      "reserve": 1000000,
+      "paramilitary": 100000,
+      "nuclear": "None (gave up Soviet arsenal in 1994)",
+      "branches": [
+        { "name": "Ground Forces", "personnel": 450000, "note": "War-hardened; NATO + Soviet equipment mix" },
+        { "name": "Navy", "personnel": 15000, "note": "Sank/neutralized much of Russia's Black Sea Fleet via drones" },
+        { "name": "Air Force", "personnel": 45000, "note": "Operating F-16s and Mirage 2000 alongside MiG/Su" },
+        { "name": "Unmanned Systems Forces", "personnel": 50000, "note": "World-first dedicated drone branch (2024)" }
+      ],
+      "arsenal": { "tanks": 1100, "combat_aircraft": 130, "naval": 12, "submarines": 0, "carriers": 0 },
+      "summary": "Battle-hardened by full-scale war since 2022 and a global pioneer of drone warfare. Stood up the world's first dedicated Unmanned Systems Force and integrates Western weapons (HIMARS, Patriot, F-16) with deep combat experience."
+    },
+    "Poland": {
+      "tier": 2,
+      "budget_usd_b": 35,
+      "active": 202000,
+      "reserve": 50000,
+      "paramilitary": 39000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 110000, "note": "Massive buy: M1 Abrams, K2, Leopard 2" },
+        { "name": "Navy", "personnel": 12000, "note": "Baltic-focused; frigate program" },
+        { "name": "Air Force", "personnel": 20000, "note": "F-35A on order; FA-50, F-16" }
+      ],
+      "arsenal": { "tanks": 700, "combat_aircraft": 110, "naval": 30, "submarines": 1, "carriers": 0 },
+      "summary": "NATO's most aggressively rearming member, targeting Europe's largest land army. Spending ~4% of GDP on a huge influx of American and South Korean armor, artillery, and aircraft as a frontline state against Russia."
+    },
+    "Spain": {
+      "tier": 2,
+      "budget_usd_b": 23,
+      "active": 117000,
+      "reserve": 15000,
+      "paramilitary": 76000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 71000, "note": "Leopard 2E tanks" },
+        { "name": "Navy", "personnel": 21000, "note": "Juan Carlos I carrier; S-80 subs" },
+        { "name": "Air & Space Force", "personnel": 21000, "note": "Eurofighter; future FCAS partner" }
+      ],
+      "arsenal": { "tanks": 330, "combat_aircraft": 140, "naval": 75, "submarines": 3, "carriers": 1 },
+      "summary": "A NATO Mediterranean power with an amphibious carrier and a solid shipbuilding industry (Navantia). A partner in the Franco-German-Spanish FCAS next-generation fighter program."
+    },
+    "Canada": {
+      "tier": 3,
+      "budget_usd_b": 30,
+      "active": 68000,
+      "reserve": 27000,
+      "paramilitary": 5000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Canadian Army", "personnel": 23000, "note": "Leopard 2; NATO Latvia battlegroup lead" },
+        { "name": "Royal Canadian Navy", "personnel": 8500, "note": "Halifax frigates; new River-class destroyers" },
+        { "name": "Royal Canadian Air Force", "personnel": 12000, "note": "F-35A on order; replacing CF-18" }
+      ],
+      "arsenal": { "tanks": 80, "combat_aircraft": 90, "naval": 50, "submarines": 4, "carriers": 0 },
+      "summary": "A NORAD and NATO member with Arctic-sovereignty responsibilities and chronic readiness challenges. Modernizing with F-35s and new warships while leading NATO's Latvia battlegroup."
+    },
+    "Taiwan": {
+      "tier": 2,
+      "budget_usd_b": 19,
+      "active": 215000,
+      "reserve": 1660000,
+      "paramilitary": 12000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 130000, "note": "Reinstated 1-year conscription (2024)" },
+        { "name": "Navy", "personnel": 40000, "note": "Indigenous submarine program (Hai Kun)" },
+        { "name": "Air Force", "personnel": 35000, "note": "F-16V, indigenous IDF jets" }
+      ],
+      "arsenal": { "tanks": 750, "combat_aircraft": 290, "naval": 90, "submarines": 4, "carriers": 0 },
+      "summary": "Building an asymmetric 'porcupine' defense against Chinese invasion: mobile anti-ship and air-defense missiles, sea mines, an indigenous submarine, and a restored one-year conscription term."
+    },
+    "Vietnam": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 470000,
+      "reserve": 5000000,
+      "paramilitary": 5000000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army (PAVN)", "personnel": 412000, "note": "Large land force; total-war doctrine" },
+        { "name": "Navy", "personnel": 42000, "note": "6 Kilo-class subs deter China in S. China Sea" },
+        { "name": "Air Force", "personnel": 30000, "note": "Su-30MK2; diversifying suppliers" }
+      ],
+      "arsenal": { "tanks": 2100, "combat_aircraft": 190, "naval": 65, "submarines": 6, "carriers": 0 },
+      "summary": "A large, experienced military leaning on Russian equipment but diversifying suppliers amid South China Sea tensions. Its six Kilo-class submarines form a credible anti-access deterrent against China."
+    },
+    "Greece": {
+      "tier": 3,
+      "budget_usd_b": 8,
+      "active": 142000,
+      "reserve": 220000,
+      "paramilitary": 4000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 100000, "note": "Large Leopard 2/1 tank fleet" },
+        { "name": "Navy", "personnel": 18000, "note": "French FDI frigates; Type 214 subs" },
+        { "name": "Air Force", "personnel": 24000, "note": "Rafale, F-16 Viper, F-35 on order" }
+      ],
+      "arsenal": { "tanks": 1300, "combat_aircraft": 200, "naval": 40, "submarines": 11, "carriers": 0 },
+      "summary": "A NATO member that spends heavily on defense relative to its size, driven by tensions with Turkey in the Aegean. Modernizing with Rafale jets, French frigates, and forthcoming F-35s."
+    },
+    "Sweden": {
+      "tier": 3,
+      "budget_usd_b": 12,
+      "active": 24000,
+      "reserve": 32000,
+      "paramilitary": 22000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 8000, "note": "Reintroduced conscription; Total Defence" },
+        { "name": "Navy", "personnel": 4000, "note": "Gotland AIP subs (Stirling engine pioneers)" },
+        { "name": "Air Force", "personnel": 3000, "note": "Indigenous Gripen E fighter" }
+      ],
+      "arsenal": { "tanks": 120, "combat_aircraft": 95, "naval": 35, "submarines": 5, "carriers": 0 },
+      "summary": "NATO's newest member (2024) with a uniquely self-sufficient defense industry — the Gripen fighter, AIP submarines, and CV90 IFVs. Reviving its Cold War 'Total Defence' society-wide model against Russia."
+    },
+    "Netherlands": {
+      "tier": 3,
+      "budget_usd_b": 24,
+      "active": 49000,
+      "reserve": 6000,
+      "paramilitary": 6000,
+      "nuclear": "None (hosts US B61 under NATO sharing)",
+      "branches": [
+        { "name": "Army", "personnel": 20000, "note": "Integrated with German divisions" },
+        { "name": "Navy", "personnel": 10000, "note": "Strong in mine warfare; air-defense frigates" },
+        { "name": "Air Force", "personnel": 9000, "note": "F-35A operator" }
+      ],
+      "arsenal": { "tanks": 18, "combat_aircraft": 75, "naval": 50, "submarines": 4, "carriers": 0 },
+      "summary": "A small, high-tech NATO force deeply integrated with Germany's army. An early F-35 adopter known for naval air-defense and mine-countermeasure expertise."
+    },
+    "Norway": {
+      "tier": 3,
+      "budget_usd_b": 9,
+      "active": 26000,
+      "reserve": 40000,
+      "paramilitary": 0,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 9000, "note": "Arctic/High North warfare specialists" },
+        { "name": "Navy", "personnel": 9000, "note": "Nansen frigates; Ula-class subs" },
+        { "name": "Air Force", "personnel": 5000, "note": "F-35A; P-8 maritime patrol" }
+      ],
+      "arsenal": { "tanks": 36, "combat_aircraft": 60, "naval": 60, "submarines": 6, "carriers": 0 },
+      "summary": "NATO's northern sentinel, specializing in Arctic warfare and monitoring Russian naval activity in the High North and GIUK gap. An early F-35 operator and developer of the Naval Strike Missile."
+    },
+    "United Arab Emirates": {
+      "tier": 3,
+      "budget_usd_b": 22,
+      "active": 63000,
+      "reserve": 0,
+      "paramilitary": 0,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 44000, "note": "Leclerc tanks; combat experience in Yemen" },
+        { "name": "Navy", "personnel": 3000, "note": "Baynunah corvettes" },
+        { "name": "Air Force", "personnel": 4500, "note": "F-16 Block 60, Mirage 2000, Rafale on order" }
+      ],
+      "arsenal": { "tanks": 430, "combat_aircraft": 160, "naval": 75, "submarines": 0, "carriers": 0 },
+      "summary": "A small but professional and combat-tested Gulf force — dubbed 'Little Sparta' — with advanced Western aircraft, a growing domestic industry (EDGE Group), and regional power-projection ambitions."
+    },
+    "Thailand": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 360000,
+      "reserve": 200000,
+      "paramilitary": 90000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 245000, "note": "Politically powerful; mixed US/Chinese gear" },
+        { "name": "Navy", "personnel": 70000, "note": "Operates a (largely inactive) light carrier" },
+        { "name": "Air Force", "personnel": 45000, "note": "Gripen C/D; F-16" }
+      ],
+      "arsenal": { "tanks": 400, "combat_aircraft": 110, "naval": 75, "submarines": 0, "carriers": 1 },
+      "summary": "A major Southeast Asian military hedging between the US (a treaty ally) and China (an arms supplier). Notable for operating one of the world's smallest aircraft carriers."
+    },
+    "Algeria": {
+      "tier": 3,
+      "budget_usd_b": 25,
+      "active": 130000,
+      "reserve": 150000,
+      "paramilitary": 187000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 110000, "note": "Largest in Africa by spending; T-90 tanks" },
+        { "name": "Navy", "personnel": 6000, "note": "Kilo-class subs; MEKO frigates" },
+        { "name": "Air Force", "personnel": 14000, "note": "Su-30MKA; reportedly Su-57 on order" }
+      ],
+      "arsenal": { "tanks": 1300, "combat_aircraft": 230, "naval": 85, "submarines": 6, "carriers": 0 },
+      "summary": "Africa's biggest defense spender, fielding the continent's most advanced Russian-equipped arsenal. Postured against regional instability and a long rivalry with Morocco."
+    },
+    "South Africa": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 73000,
+      "reserve": 15000,
+      "paramilitary": 0,
+      "nuclear": "None (dismantled apartheid-era arsenal)",
+      "branches": [
+        { "name": "Army", "personnel": 40000, "note": "Rooikat, Ratel; readiness eroded by budget cuts" },
+        { "name": "Navy", "personnel": 7000, "note": "Valour frigates; Heroine subs" },
+        { "name": "Air Force", "personnel": 10000, "note": "Gripen fleet largely grounded by funding" }
+      ],
+      "arsenal": { "tanks": 200, "combat_aircraft": 40, "naval": 30, "submarines": 3, "carriers": 0 },
+      "summary": "Once Africa's most capable military and the only state to build then voluntarily dismantle nuclear weapons. Now hollowed out by chronic underfunding, with much of its modern equipment non-operational."
+    },
+    "Nigeria": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 230000,
+      "reserve": 0,
+      "paramilitary": 80000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 200000, "note": "Fighting Boko Haram/ISWAP & banditry" },
+        { "name": "Navy", "personnel": 25000, "note": "Gulf of Guinea anti-piracy" },
+        { "name": "Air Force", "personnel": 18000, "note": "JF-17, A-29 Super Tucano, attack drones" }
+      ],
+      "arsenal": { "tanks": 360, "combat_aircraft": 40, "naval": 55, "submarines": 0, "carriers": 0 },
+      "summary": "West Africa's largest military, heavily committed to internal counter-insurgency against jihadist groups and bandits. Acquiring Chinese JF-17 jets and armed drones to modernize."
+    },
+    "Mexico": {
+      "tier": 3,
+      "budget_usd_b": 9,
+      "active": 260000,
+      "reserve": 82000,
+      "paramilitary": 130000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army (SEDENA)", "personnel": 200000, "note": "Cartel/internal-security focused" },
+        { "name": "Navy (SEMAR)", "personnel": 70000, "note": "Includes marines; counter-narcotics at sea" },
+        { "name": "Air Force", "personnel": 18000, "note": "Light attack & transport, no modern fighters" },
+        { "name": "National Guard", "personnel": 130000, "note": "Militarized internal security force (2019)" }
+      ],
+      "arsenal": { "tanks": 0, "combat_aircraft": 0, "naval": 140, "submarines": 0, "carriers": 0 },
+      "summary": "A military oriented almost entirely toward internal security and the fight against drug cartels rather than external defense. The armed forces have taken on expanding civilian and infrastructure roles."
+    },
+    "Argentina": {
+      "tier": 3,
+      "budget_usd_b": 3,
+      "active": 75000,
+      "reserve": 0,
+      "paramilitary": 31000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 45000, "note": "Aging equipment; limited budget" },
+        { "name": "Navy", "personnel": 18000, "note": "Lost sub ARA San Juan (2017); rebuilding" },
+        { "name": "Air Force", "personnel": 12000, "note": "Acquiring F-16s from Denmark" }
+      ],
+      "arsenal": { "tanks": 230, "combat_aircraft": 30, "naval": 40, "submarines": 1, "carriers": 0 },
+      "summary": "A historically significant South American military diminished by decades of underfunding. Beginning to modernize with second-hand F-16 fighters after years without a supersonic combat capability."
+    },
+    "Colombia": {
+      "tier": 3,
+      "budget_usd_b": 11,
+      "active": 295000,
+      "reserve": 35000,
+      "paramilitary": 190000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 235000, "note": "Decades of counter-insurgency experience" },
+        { "name": "Navy", "personnel": 47000, "note": "Riverine & Caribbean/Pacific patrol" },
+        { "name": "Air Force", "personnel": 14000, "note": "Kfir jets; replacing with Gripen" }
+      ],
+      "arsenal": { "tanks": 0, "combat_aircraft": 20, "naval": 235, "submarines": 4, "carriers": 0 },
+      "summary": "A US partner with deep counter-insurgency and counter-narcotics experience from its long war against FARC and cartels. Modernizing its air force with Swedish Gripen fighters."
+    },
+    "Czechia": {
+      "tier": 3,
+      "budget_usd_b": 6,
+      "active": 28000,
+      "reserve": 4000,
+      "paramilitary": 3000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Land Forces", "personnel": 14000, "note": "Acquiring Leopard 2A8 tanks" },
+        { "name": "Air Force", "personnel": 6000, "note": "Leasing Gripen; F-35A on order" }
+      ],
+      "arsenal": { "tanks": 60, "combat_aircraft": 35, "naval": 0, "submarines": 0, "carriers": 0 },
+      "summary": "A small, modernizing NATO member that has led ammunition-procurement initiatives for Ukraine. Replacing legacy Soviet gear with Leopard 2 tanks and ordering F-35 fighters."
+    },
+    "Finland": {
+      "tier": 3,
+      "budget_usd_b": 7,
+      "active": 24000,
+      "reserve": 900000,
+      "paramilitary": 3000,
+      "nuclear": "None",
+      "branches": [
+        { "name": "Army", "personnel": 16000, "note": "Wartime strength ~280k; huge artillery park" },
+        { "name": "Navy", "personnel": 4000, "note": "Coastal defense; Pohjanmaa corvettes" },
+        { "name": "Air Force", "personnel": 4000, "note": "F/A-18 Hornet; 64 F-35A on order" }
+      ],
+      "arsenal": { "tanks": 200, "combat_aircraft": 60, "naval": 20, "submarines": 0, "carriers": 0 },
+      "summary": "Joined NATO in 2023, doubling the alliance's border with Russia. Maintains conscription and one of Europe's largest artillery forces and wartime reserves relative to its population, plus 64 incoming F-35s."
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "note": "Military and dual-use space capabilities from public sources (UCS Satellite Database, national space agencies, defense reporting), ~2024-2025. Satellite counts are approximate active totals (all operators of that nationality). 'country' uses Natural Earth ADMIN naming.",
+  "generated": "2026-06-02",
+  "powers": {
+    "United States of America": {
+      "agency": "US Space Force / NASA / NRO",
+      "satellites": 8500,
+      "military_branch": "US Space Force (est. 2019)",
+      "capabilities": ["GPS constellation", "Demonstrated ASAT (2008)", "Missile-warning (SBIRS/Next-Gen OPIR)", "Reusable launch (SpaceX)", "X-37B spaceplane", "Starlink/Starshield mega-constellations"],
+      "summary": "The dominant space power, with by far the most satellites (driven by SpaceX's Starlink), a dedicated military service in the Space Force, and the world's most reused launch capability."
+    },
+    "China": {
+      "agency": "CNSA / PLA Aerospace Force",
+      "satellites": 900,
+      "military_branch": "PLA Aerospace Force (2024 reorg)",
+      "capabilities": ["BeiDou navigation", "Demonstrated ASAT (2007)", "Tiangong space station", "Lunar & Mars landers", "Reusable launch in development", "Guowang mega-constellation planned"],
+      "summary": "The fastest-rising space power, operating its own crewed station (Tiangong), the BeiDou navigation system, and an expanding military space enterprise. Aims for crewed lunar landing by 2030."
+    },
+    "Russia": {
+      "agency": "Roscosmos / Russian Aerospace Forces",
+      "satellites": 180,
+      "military_branch": "Russian Space Forces (within VKS)",
+      "capabilities": ["GLONASS navigation", "Demonstrated ASAT (2021)", "Crewed Soyuz launch", "Reported nuclear-ASAT concerns", "Early-warning satellites"],
+      "summary": "A legacy space power with deep heritage (first satellite and human in orbit) but a shrinking, aging fleet. Retains GLONASS, crewed launch, and demonstrated anti-satellite weapons."
+    },
+    "India": {
+      "agency": "ISRO / Defence Space Agency",
+      "satellites": 95,
+      "military_branch": "Defence Space Agency (2019)",
+      "capabilities": ["NavIC regional navigation", "Demonstrated ASAT 'Mission Shakti' (2019)", "Chandrayaan lunar landing (2023)", "Low-cost launch (PSLV/LVM3)", "Gaganyaan crewed program"],
+      "summary": "A cost-effective space power that became the fourth nation to demonstrate an ASAT weapon and the first to land near the lunar south pole. Building a crewed-spaceflight capability."
+    },
+    "France": {
+      "agency": "CNES / French Space Command",
+      "satellites": 60,
+      "military_branch": "Space Command (2019)",
+      "capabilities": ["Military recon (CSO/Helios)", "Secure comms (Syracuse)", "Ariane heavy launch (via ESA)", "Space-situational awareness"],
+      "summary": "Europe's leading military space nation, with a dedicated Space Command, sovereign reconnaissance satellites, and the Ariane launcher anchoring European access to orbit."
+    },
+    "United Kingdom": {
+      "agency": "UK Space Agency / UK Space Command",
+      "satellites": 650,
+      "military_branch": "UK Space Command (2021)",
+      "capabilities": ["Skynet military comms", "OneWeb constellation (UK-backed)", "Emerging domestic launch (Scotland)"],
+      "summary": "Home to the OneWeb broadband constellation and the Skynet military-communications system, with a new Space Command and developing domestic launch sites in Scotland."
+    },
+    "Japan": {
+      "agency": "JAXA / Space Operations Group",
+      "satellites": 90,
+      "military_branch": "Space Operations Group (ASDF, 2020)",
+      "capabilities": ["QZSS navigation augmentation", "H3 launch vehicle", "Lunar SLIM lander", "Space-domain awareness"],
+      "summary": "A capable civil and military space actor with its own launchers (H3), a navigation-augmentation constellation (QZSS), and a growing defense focus on space-domain awareness."
+    },
+    "Germany": {
+      "agency": "DLR / German Space Command",
+      "satellites": 75,
+      "military_branch": "German Space Command (2021)",
+      "capabilities": ["SAR-Lupe/SARah radar recon", "Secure comms (SatcomBw)", "ESA contributor"],
+      "summary": "Operates sovereign radar-reconnaissance satellites and military communications, and is a major contributor to the European Space Agency, with a new national Space Command."
+    },
+    "Israel": {
+      "agency": "Israel Space Agency / IDF",
+      "satellites": 25,
+      "military_branch": "IDF space units",
+      "capabilities": ["Ofek recon satellites", "Indigenous Shavit launcher (rare westward launch)", "Amos comms"],
+      "summary": "A small but advanced space power with indigenous Ofek reconnaissance satellites and the Shavit launcher — notable for launching westward over the Mediterranean for security reasons."
+    },
+    "Italy": {
+      "agency": "ASI / Italian Space Command",
+      "satellites": 40,
+      "military_branch": "COMSPAZIO (2020)",
+      "capabilities": ["COSMO-SkyMed radar recon", "Vega launcher", "ESA contributor"],
+      "summary": "Operates the dual-use COSMO-SkyMed radar-imaging constellation and the Vega small-launch vehicle, with a dedicated military space command."
+    },
+    "South Korea": {
+      "agency": "KASA / military space",
+      "satellites": 35,
+      "military_branch": "Emerging military space (425 program)",
+      "capabilities": ["Indigenous Nuri (KSLV-II) launcher", "Military recon constellation (425)", "KPS navigation planned"],
+      "summary": "A new but fast-moving space power that joined the launch club with its indigenous Nuri rocket and is fielding a dedicated military reconnaissance-satellite constellation."
+    },
+    "Iran": {
+      "agency": "ISA / IRGC Aerospace Force",
+      "satellites": 12,
+      "military_branch": "IRGC Aerospace Force",
+      "capabilities": ["Indigenous SLVs (Simorgh, Qased)", "Military Nour satellites", "Solid-fuel space launchers"],
+      "summary": "Has achieved indigenous satellite launch — including via the IRGC — raising proliferation concerns because space-launch vehicles share technology with long-range ballistic missiles."
+    },
+    "North Korea": {
+      "agency": "NADA",
+      "satellites": 2,
+      "military_branch": "Military space program",
+      "capabilities": ["Unha/Chollima launchers", "Malligyong recon satellite (2023)"],
+      "summary": "Has placed military reconnaissance satellites in orbit using rockets derived from its ballistic-missile program, drawing international sanctions."
+    }
+  },
+  "launch_sites": [
+    { "id": "ls-canaveral", "name": "Cape Canaveral / Kennedy", "country": "United States of America", "lat": 28.49, "lng": -80.58, "note": "America's busiest spaceport; SpaceX, ULA, NASA crewed launches." },
+    { "id": "ls-vandenberg", "name": "Vandenberg SFB", "country": "United States of America", "lat": 34.74, "lng": -120.57, "note": "US west-coast polar-orbit and military launches." },
+    { "id": "ls-baikonur", "name": "Baikonur Cosmodrome", "country": "Kazakhstan", "lat": 45.92, "lng": 63.34, "note": "Russia-leased; launched Sputnik and Gagarin. World's oldest spaceport." },
+    { "id": "ls-plesetsk", "name": "Plesetsk Cosmodrome", "country": "Russia", "lat": 62.93, "lng": 40.58, "note": "Russia's primary military launch site." },
+    { "id": "ls-vostochny", "name": "Vostochny Cosmodrome", "country": "Russia", "lat": 51.88, "lng": 128.33, "note": "Russia's newest spaceport, reducing reliance on Baikonur." },
+    { "id": "ls-jiuquan", "name": "Jiuquan Satellite Launch Center", "country": "China", "lat": 40.96, "lng": 100.29, "note": "China's crewed-spaceflight launch base (Shenzhou)." },
+    { "id": "ls-wenchang", "name": "Wenchang Space Launch Site", "country": "China", "lat": 19.61, "lng": 110.95, "note": "Coastal site for heavy Long March 5 and station modules." },
+    { "id": "ls-xichang", "name": "Xichang Satellite Launch Center", "country": "China", "lat": 28.25, "lng": 102.03, "note": "BeiDou navigation and geostationary launches." },
+    { "id": "ls-sriharikota", "name": "Satish Dhawan (Sriharikota)", "country": "India", "lat": 13.72, "lng": 80.23, "note": "India's spaceport for PSLV/LVM3 and Chandrayaan." },
+    { "id": "ls-tanegashima", "name": "Tanegashima Space Center", "country": "Japan", "lat": 30.40, "lng": 130.97, "note": "Japan's main launch site for H3/H-IIA." },
+    { "id": "ls-kourou", "name": "Guiana Space Centre (Kourou)", "country": "France", "lat": 5.24, "lng": -52.77, "note": "Europe's spaceport; equatorial site for Ariane/Vega." },
+    { "id": "ls-naro", "name": "Naro Space Center", "country": "South Korea", "lat": 34.43, "lng": 127.54, "note": "Launch site for South Korea's indigenous Nuri rocket." },
+    { "id": "ls-palmachim", "name": "Palmachim Airbase", "country": "Israel", "lat": 31.90, "lng": 34.69, "note": "Israel launches Ofek satellites westward over the sea." },
+    { "id": "ls-semnan", "name": "Imam Khomeini Spaceport", "country": "Iran", "lat": 35.23, "lng": 53.92, "note": "Iran's main satellite-launch site." },
+    { "id": "ls-sohae", "name": "Sohae Satellite Launching Station", "country": "North Korea", "lat": 39.66, "lng": 124.71, "note": "North Korea's primary space-launch facility." }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "note": "Publicly documented armed / militant / criminal organizations. Coordinates mark a primary area of operations or base region, not an exact address. Status reflects broadly reported public information and may change.",
+  "generated": "2026-06-02",
+  "groups": [
+    {
+      "id": "g-isis",
+      "name": "Islamic State (ISIS / ISIL / Daesh)",
+      "type": "Jihadist insurgency",
+      "lat": 35.0, "lng": 40.0,
+      "region": "Syria–Iraq; affiliates across Africa & Asia",
+      "founded": "2013 (roots from 1999)",
+      "status": "Territorial caliphate destroyed 2019; persists as insurgency with global affiliates (ISIS-K, ISWAP).",
+      "designations": "UN, US, EU, UK designated terrorist organization",
+      "summary": "Salafi-jihadist group that seized a third of Iraq and Syria in 2014 and declared a 'caliphate.' Now decentralized, with active provinces in the Sahel, Central Africa, and Afghanistan (ISIS-K)."
+    },
+    {
+      "id": "g-aq",
+      "name": "al-Qaeda",
+      "type": "Jihadist network",
+      "lat": 33.9, "lng": 67.7,
+      "region": "Afghanistan–Pakistan core; global franchises",
+      "founded": "1988",
+      "status": "Active through regional franchises (AQAP, AQIM, al-Shabaab, JNIM).",
+      "designations": "UN, US, EU, UK designated terrorist organization",
+      "summary": "Global jihadist network behind the 9/11 attacks. Operates today mainly via semi-autonomous regional affiliates that wage insurgencies across the Sahel, Horn of Africa, and Arabian Peninsula."
+    },
+    {
+      "id": "g-jnim",
+      "name": "JNIM (Jama'at Nasr al-Islam wal Muslimin)",
+      "type": "Jihadist coalition (al-Qaeda affiliate)",
+      "lat": 16.3, "lng": -2.0,
+      "region": "Mali, Burkina Faso, Niger (central Sahel)",
+      "founded": "2017",
+      "status": "Highly active; among the deadliest insurgencies in the world.",
+      "designations": "UN, US designated terrorist organization",
+      "summary": "Al-Qaeda's Sahel coalition, formed by merging several Malian jihadist factions. Controls swaths of rural Sahel and is a primary driver of the region's security collapse and military coups."
+    },
+    {
+      "id": "g-boko",
+      "name": "Boko Haram / ISWAP",
+      "type": "Jihadist insurgency",
+      "lat": 11.8, "lng": 13.2,
+      "region": "Lake Chad Basin (Nigeria, Niger, Chad, Cameroon)",
+      "founded": "2002",
+      "status": "Active; fractured into Boko Haram and the larger ISIS-aligned ISWAP.",
+      "designations": "UN, US designated terrorist organization",
+      "summary": "Nigerian jihadist movement infamous for mass abductions and attacks on civilians. Its ISIS-aligned splinter, ISWAP, now dominates the Lake Chad insurgency."
+    },
+    {
+      "id": "g-shabaab",
+      "name": "al-Shabaab",
+      "type": "Jihadist insurgency (al-Qaeda affiliate)",
+      "lat": 2.0, "lng": 45.3,
+      "region": "Somalia; cross-border into Kenya",
+      "founded": "2006",
+      "status": "Active; controls significant rural territory in southern Somalia.",
+      "designations": "UN, US, UK designated terrorist organization",
+      "summary": "Al-Qaeda's East African affiliate, waging a long insurgency against Somalia's government and AU forces. Funds itself through extortion and taxation and stages mass-casualty attacks in Mogadishu and Kenya."
+    },
+    {
+      "id": "g-hezbollah",
+      "name": "Hezbollah",
+      "type": "Political-military organization (Iran-aligned)",
+      "lat": 33.85, "lng": 35.5,
+      "region": "Lebanon; operations in Syria",
+      "founded": "1982",
+      "status": "Active; heavily degraded in 2024 conflict with Israel but remains armed.",
+      "designations": "US, UK, EU (military wing / full) designated; Arab League",
+      "summary": "Lebanese Shia movement and the most heavily armed non-state actor in the world, backed by Iran. A dominant force in Lebanese politics and a core member of the 'Axis of Resistance.'"
+    },
+    {
+      "id": "g-hamas",
+      "name": "Hamas",
+      "type": "Political-military organization",
+      "lat": 31.5, "lng": 34.47,
+      "region": "Gaza Strip",
+      "founded": "1987",
+      "status": "Active; governing/military structures heavily damaged in the 2023–2025 Gaza war.",
+      "designations": "US, EU, UK designated terrorist organization",
+      "summary": "Palestinian Islamist movement that governed Gaza from 2007. Its October 2023 attack on Israel triggered the deadliest Israeli–Palestinian war to date."
+    },
+    {
+      "id": "g-houthi",
+      "name": "Houthis (Ansar Allah)",
+      "type": "Armed political movement (Iran-aligned)",
+      "lat": 15.35, "lng": 44.2,
+      "region": "Northern Yemen",
+      "founded": "1990s",
+      "status": "Active; control northern Yemen and attack Red Sea shipping.",
+      "designations": "US designated (FTO, re-listed 2024)",
+      "summary": "Zaydi Shia movement controlling Yemen's most populous regions. Since 2023 they have attacked commercial and naval shipping in the Red Sea, disrupting global trade."
+    },
+    {
+      "id": "g-taliban-ttp",
+      "name": "Tehrik-i-Taliban Pakistan (TTP)",
+      "type": "Jihadist insurgency",
+      "lat": 33.0, "lng": 70.3,
+      "region": "Pakistan–Afghanistan border (KP, FATA)",
+      "founded": "2007",
+      "status": "Active and resurgent since the Afghan Taliban's 2021 takeover.",
+      "designations": "UN, US designated terrorist organization",
+      "summary": "Pakistani Taliban umbrella waging insurgency against the Pakistani state. Distinct from the Afghan Taliban but ideologically aligned and sheltered across the border."
+    },
+    {
+      "id": "g-wagner",
+      "name": "Wagner Group / Africa Corps",
+      "type": "Private military company (Russia-linked)",
+      "lat": 15.0, "lng": 19.0,
+      "region": "Russia; deployments across the Sahel, Libya, CAR",
+      "founded": "2014",
+      "status": "Active; restructured under Russian state control as 'Africa Corps' after 2023.",
+      "designations": "US designated transnational criminal organization",
+      "summary": "Russian state-linked mercenary network projecting Moscow's influence in Africa and Ukraine. Tied to resource extraction deals and widely documented abuses of civilians."
+    },
+    {
+      "id": "g-m23",
+      "name": "M23 (March 23 Movement)",
+      "type": "Armed rebel group",
+      "lat": -1.7, "lng": 29.2,
+      "region": "Eastern DR Congo (North Kivu)",
+      "founded": "2012",
+      "status": "Highly active; seized major eastern DRC cities in 2024–2025.",
+      "designations": "Sanctioned by US, EU; UN reports of Rwandan backing",
+      "summary": "Tutsi-led rebel group in eastern Congo, widely reported to be backed by Rwanda. Its 2025 offensive captured Goma and Bukavu, displacing millions and risking a wider regional war."
+    },
+    {
+      "id": "g-cjng",
+      "name": "Cartel Jalisco Nueva Generación (CJNG)",
+      "type": "Transnational criminal organization",
+      "lat": 20.67, "lng": -103.35,
+      "region": "Mexico (Jalisco) and nationwide",
+      "founded": "2009",
+      "status": "Active; one of Mexico's two dominant cartels.",
+      "designations": "US designated foreign terrorist organization (2025)",
+      "summary": "Among the most powerful and violent Mexican cartels, with a paramilitary wing and global drug-trafficking reach, especially in fentanyl and methamphetamine."
+    },
+    {
+      "id": "g-sinaloa",
+      "name": "Sinaloa Cartel",
+      "type": "Transnational criminal organization",
+      "lat": 24.8, "lng": -107.4,
+      "region": "Mexico (Sinaloa) and global networks",
+      "founded": "1989",
+      "status": "Active; fractured by internal war among rival factions.",
+      "designations": "US designated foreign terrorist organization (2025)",
+      "summary": "Historically Mexico's most powerful drug-trafficking organization. A 2024–2025 internal split between rival factions has driven a surge of violence in Sinaloa."
+    },
+    {
+      "id": "g-hts",
+      "name": "Hayat Tahrir al-Sham (HTS)",
+      "type": "Islamist armed movement",
+      "lat": 35.93, "lng": 36.63,
+      "region": "Northwest Syria (Idlib); national role since 2024",
+      "founded": "2017 (ex-Nusra Front)",
+      "status": "Led the 2024 offensive that toppled the Assad regime; now central to Syria's transition.",
+      "designations": "UN, US designated (status under review post-2024)",
+      "summary": "Former al-Qaeda affiliate that governed Idlib and led the lightning 2024 offensive ending five decades of Assad family rule, thrusting it into national power."
+    },
+    {
+      "id": "g-alshabaab-moz",
+      "name": "Ansar al-Sunna (ISIS-Mozambique)",
+      "type": "Jihadist insurgency",
+      "lat": -12.0, "lng": 40.5,
+      "region": "Cabo Delgado, northern Mozambique",
+      "founded": "2017",
+      "status": "Active; insurgency around gas-rich Cabo Delgado.",
+      "designations": "US designated terrorist organization",
+      "summary": "ISIS-aligned insurgency threatening multi-billion-dollar natural gas projects in northern Mozambique, drawing in Rwandan and regional troops."
+    }
+  ]
+}
