@@ -8,9 +8,10 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "data": "node scripts/fetch-acled.mjs || node scripts/fetch-conflicts.mjs",
+    "data": "node scripts/fetch-acled.mjs || node scripts/fetch-conflicts.mjs; node scripts/fetch-frontline.mjs || true",
     "data:acled": "node scripts/fetch-acled.mjs",
-    "data:gdelt": "node scripts/fetch-conflicts.mjs"
+    "data:gdelt": "node scripts/fetch-conflicts.mjs",
+    "data:frontline": "node scripts/fetch-frontline.mjs"
   },
   "dependencies": {
     "globe.gl": "^2.46.1",

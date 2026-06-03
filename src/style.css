@@ -244,6 +244,7 @@ body::after {
 .swatch-mfr   { background: #ff5db1; box-shadow: 0 0 8px #ff5db1; }
 .swatch-base  { background: #4fd08a; box-shadow: 0 0 8px #4fd08a; }
 .swatch-space { background: #b388ff; box-shadow: 0 0 8px #b388ff; }
+.swatch-front { background: #ff3b3b; box-shadow: 0 0 8px #ff3b3b; }
 .panel-hint {
   margin: 8px 4px 0;
   font-size: 10px;
